@@ -18,6 +18,7 @@
 <script src="../lib/release_panels.js"></script>
 <script src="../lib/econ_calendar.js"></script>
 <script src="../lib/chart_widget.js"></script>
+<script src="../lib/chart_workspace_plus.js"></script>
 <script src="../data/live_snapshot.js"></script>
 <style>
   :root{--bg:#0e1117;--card:#161b26;--line:#262d3d;--txt:#d7dde8;--dim:#8a94a6;--up:#e5534b;--dn:#4caf7d;--gold:#d4a944;--blue:#5b9bd5;}
@@ -444,6 +445,8 @@
 <button class="tag2" onclick="presetWSd(['沪金主连','沪银主连','INE原油主连'])">境内商品</button>
 </p></div>
 <div class="cw" id="cw-wsd"></div>
+<div class="card" style="margin-top:12px;"><p style="font-size:13px;margin:0;"><b style="color:var(--gold)">图表工作区 PLUS</b>：函数运算（环比/同比/差分/移动平均/归一化/Z-score）· 双序列四则运算生成衍生序列 · 相关性分析（相关系数/滚动相关/散点分布）· 每条序列可选左轴/右轴、坐标轴可倒置：</p></div>
+<div id="cw-plus"></div>
 </section>
 <section class="dp" id="dp6">
 <!-- ============ 消息解读区（关键字自动归类·⚙️规则生成） ============ -->
@@ -578,7 +581,7 @@ document.addEventListener('DOMContentLoaded', loadNewsDigest);
 /* ---------- 图表工作区（懒挂载） ---------- */
 var _wsdDone=false;
 function presetWSd(ids){ document.getElementById('cw-wsd').innerHTML=''; chartWidget('cw-wsd', ids, null); _wsdDone=true; }
-function mountWSd(){ if(_wsdDone)return; chartWidget('cw-wsd', ['DGS10','DGS30','Y_USDJPY'], null); _wsdDone=true; }
+function mountWSd(){ if(_wsdDone)return; chartWidget('cw-wsd', ['DGS10','DGS30','Y_USDJPY'], null); if(window.chartWorkspacePlus) chartWorkspacePlus('cw-plus', ['DGS10','DFII10','T5YIE']); _wsdDone=true; }
 document.querySelectorAll('[data-dp="dp9"]').forEach(function(b){b.addEventListener('click',function(){setTimeout(mountWSd,60);});});
 /* ====== 流动性追踪（日频·读 data/liquidity.json，管线每日09:05 BJT更新） ====== */
 var _liqDone=false;
