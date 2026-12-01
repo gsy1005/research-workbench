@@ -180,7 +180,7 @@ table.fw td.hl{font-weight:700;color:var(--red);}
 
 <div class="toolbar">
   <button class="tb tb-png" id="lpTopBtn" type="button">↻ 市场脆弱性/流动性监测</button>
-  <button class="tb tb-png" onclick="exportPNG()">导出图片 PNG</button>
+  <button class="tb tb-png" onclick="exportPNG(this)">导出图片 PNG</button>
   <button class="tb tb-csv" onclick="exportCSV()">导出表格 CSV</button>
   <span class="hint">导出为本页最新数据 · 自定义图表区可自选指标/区间/图型 · 顶部按钮重新生成市场脆弱性/流动性监测评价</span>
 </div>
@@ -1008,12 +1008,23 @@ function dlBlob(blob, name){
   document.body.appendChild(a); a.click(); setTimeout(function(){URL.revokeObjectURL(a.href); a.remove();},800);
 }
 function todayTag(){ var d=new Date(); return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0'); }
-function exportPNG(){
-  if(!window.html2canvas){ alert('图片组件未加载'); return; }
+function exportPNG(btn){
+  if(!window.html2canvas){ alert('图片组件未加载，请检查网络后刷新页面'); return; }
+  if(btn){ btn.disabled=true; btn.textContent='生成中…页面较大约需10-30秒'; }
   var node=document.querySelector('.wrap');
-  html2canvas(node,{backgroundColor:'#ffffff',scale:2,useCORS:true,windowWidth:document.documentElement.scrollWidth}).then(function(cv){
-    cv.toBlob(function(b){ dlBlob(b,'宏观数据日报_'+todayTag()+'.png'); });
-  });
+  var h=node?node.scrollHeight:document.documentElement.scrollHeight;
+  var sc=h>9000?1.2:(h>5000?1.5:2);
+  html2canvas(node,{backgroundColor:'#ffffff',scale:sc,useCORS:true,logging:false,windowWidth:document.documentElement.scrollWidth})
+    .then(function(cv){
+      try{
+        cv.toBlob(function(b){
+          if(!b){ alert('导出失败：画布生成失败（可能内存不足或被浏览器拦截），请重试'); return; }
+          dlBlob(b,'宏观数据日报_'+todayTag()+'.png');
+        },'image/png');
+      }catch(err){ alert('导出失败：'+err.message); }
+    })
+    .catch(function(e){ alert('导出失败：'+e.message); })
+    .finally(function(){ if(btn){ btn.disabled=false; btn.textContent='导出图片 PNG'; } });
 }
 function exportCSV(){
   var days={};

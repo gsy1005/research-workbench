@@ -706,12 +706,18 @@ window.SNOW={"dates": ["2024-01-02", "2024-01-03", "2024-01-04", "2024-01-05", "
         logging: false,
         windowWidth: document.documentElement.scrollWidth
       }).then(function (canvas) {
-        var a = document.createElement('a');
-        var d = new Date();
-        var pad = function (n) { return String(n).padStart(2, '0'); };
-        a.download = 'A股机构持仓全景_' + d.getFullYear() + pad(d.getMonth() + 1) + pad(d.getDate()) + '.png';
-        a.href = canvas.toDataURL('image/png');
-        a.click();
+        try {
+          canvas.toBlob(function (b) {
+            if (!b) { alert('导出失败：画布生成失败（可能内存不足或被浏览器拦截），请重试'); return; }
+            var a = document.createElement('a');
+            var d = new Date();
+            var pad = function (n) { return String(n).padStart(2, '0'); };
+            a.download = 'A股机构持仓全景_' + d.getFullYear() + pad(d.getMonth() + 1) + pad(d.getDate()) + '.png';
+            a.href = URL.createObjectURL(b);
+            document.body.appendChild(a); a.click();
+            setTimeout(function(){ URL.revokeObjectURL(a.href); a.remove(); }, 1000);
+          }, 'image/png');
+        } catch (err) { alert('导出失败：' + err.message); }
       }).catch(function (e) {
         alert('导出失败：' + e.message);
       }).finally(function () {
