@@ -115,7 +115,12 @@ def fred_batch(sids, limit=1700):
 
 def yahoo(sym, rng='5y'):
     url = 'https://query1.finance.yahoo.com/v8/finance/chart/%s?range=%s&interval=1d' % (urllib.parse.quote(sym, safe=''), rng)
-    t = http_get(url)
+    t = None
+    for attempt in range(4):
+        t = http_get(url)
+        if t:
+            break
+        time.sleep(2 + attempt * 2)
     if not t:
         return []
     try:

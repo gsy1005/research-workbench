@@ -1152,7 +1152,7 @@ function exportCustomCSV(){
     var h='<div><b>美元与美债</b>：DXY '+f2(_v('Y_DXY'))+'（日 '+fp(_pc('Y_DXY',1))+'% / 周 '+fp(_pc('Y_DXY',7))+'%）；美债10Y '+f2(_v('DGS10'))+'%（日 '+fbp(_bp('DGS10',1))+' / 周 '+fbp(_bp('DGS10',7))+'）。</div>'+
       '<div><b>原油与贵金属</b>：WTI '+f2(_v('DCOILWTICO'))+'美元（日 '+fp(_pc('DCOILWTICO',1))+'% / 周 '+fp(_pc('DCOILWTICO',7))+'%）；布伦特 '+f2(_v('DCOILBRENTEU'))+'美元（日 '+fp(_pc('DCOILBRENTEU',1))+'%）；黄金 '+f2(_v('Y_GOLD'))+'美元（日 '+fp(_pc('Y_GOLD',1))+'%）。</div>'+
       '<div><b>信用</b>：高收益OAS '+f2(_v('BAMLH0A0HYM2'))+'%（日 '+fbp(_bp('BAMLH0A0HYM2',1))+'）；BBB OAS '+f2(_v('BAMLC0A4CBBB'))+'%（日 '+fbp(_bp('BAMLC0A4CBBB',1))+'）；B级－美债10Y '+f1(_v('SPR_B_DGS10'))+'bp（日 '+fp(_df('SPR_B_DGS10',1),0)+'bp）。</div>'+
-      '<div><b>美股</b>：标普500 '+f2(_v('Y_GSPC'))+'（日 '+fp(_pc('Y_GSPC',1))+'% / 周 '+fp(_pc('Y_GSPC',7))+'%）；纳指 '+f2(_v('Y_IXIC'))+'（日 '+fp(_pc('Y_IXIC',1))+'%）；罗素2000（日 '+fp(_pc('Y_RUT',1))+'%）；VIX '+f2(_v('VIXCLS'))+'（日 '+fp(_df('VIXCLS',1))+'点）。</div>'+
+      '<div><b>美股</b>：标普500 '+f2(_v('Y_GSPC'))+'（日 '+fp(_pc('Y_GSPC',1))+'% / 周 '+fp(_pc('Y_GSPC',7))+'%）；纳指 '+f2(_v('Y_IXIC'))+'（日 '+fp(_pc('Y_IXIC',1))+'%）；英伟达 $'+f2(_v('Y_NVDA'))+'（日 '+fp(_pc('Y_NVDA',1))+'% / 周 '+fp(_pc('Y_NVDA',7))+'%）；罗素2000（日 '+fp(_pc('Y_RUT',1))+'%）；VIX '+f2(_v('VIXCLS'))+'（日 '+fp(_df('VIXCLS',1))+'点）。</div>'+
       '<div><b>流动性</b>：净流动性 '+f2(_v('NETLIQ'))+'万亿美元（近4周 '+fp(nl4)+'十亿美元）；SOFR-IORB '+f1(_v('SPR_SOFR_IORB'))+'bp。</div>';
     set('topMarkets',h);
   })();

@@ -2,7 +2,7 @@
 """刷新宏观日报当前使用的核心日度序列；保留各指标真实观测日。"""
 from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor, as_completed
-import csv, io, json, datetime, requests
+import csv, io, json, datetime, time, requests
 
 BASE = Path(__file__).resolve().parents[1]
 TARGET = BASE / 'data' / 'chart_series.js'
@@ -43,7 +43,17 @@ def get_fred(sid):
 def get_yahoo(item):
     key,sym=item
     u='https://query1.finance.yahoo.com/v8/finance/chart/'+requests.utils.quote(sym,safe='')+'?range=5y&interval=1d'
-    r=S.get(u,timeout=35); r.raise_for_status()
+    r=None
+    for attempt in range(4):
+        try:
+            r=S.get(u,timeout=35)
+            r.raise_for_status()
+            break
+        except Exception:
+            r=None
+            time.sleep(2 + attempt * 2)
+    if r is None:
+        raise ValueError('yahoo fetch failed after retries: '+sym)
     result=r.json()['chart']['result'][0]
     ts=result.get('timestamp') or []
     close=result['indicators']['quote'][0]['close']
