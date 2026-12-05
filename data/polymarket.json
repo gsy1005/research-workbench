@@ -1,6 +1,6 @@
 {
  "source": "Polymarket Gamma/CLOB API（GitHub Actions每日更新）",
- "fetched_at": "2026-12-05T18:16:33.512514Z",
+ "fetched_at": "2026-12-05T20:52:24.621871Z",
  "markets": [
   {
    "question": "Will Colette Kress be the next CEO of NVIDIA?",
@@ -1173,14 +1173,14 @@
    "outcomes": [
     {
      "name": "Yes",
-     "price": 0.8185
+     "price": 0.7615
     },
     {
      "name": "No",
-     "price": 0.1815
+     "price": 0.2385
     }
    ],
-   "vol24": 12754,
+   "vol24": 14543,
    "end": "2026-12-31",
    "slug": "nvidias-market-cap-end-of-2026",
    "history": [
@@ -1639,6 +1639,10 @@
     [
      "2026-12-03",
      0.6945
+    ],
+    [
+     "2026-12-05",
+     0.7615
     ]
    ]
   },
@@ -1647,14 +1651,14 @@
    "outcomes": [
     {
      "name": "Yes",
-     "price": 0.091
+     "price": 0.123
     },
     {
      "name": "No",
-     "price": 0.909
+     "price": 0.877
     }
    ],
-   "vol24": 4512,
+   "vol24": 5176,
    "end": "2026-12-31",
    "slug": "nvidias-market-cap-end-of-2026",
    "history": [
@@ -2105,6 +2109,10 @@
     [
      "2026-12-03",
      0.2485
+    ],
+    [
+     "2026-12-05",
+     0.1345
     ]
    ]
   },
@@ -2120,7 +2128,7 @@
      "price": 0.95
     }
    ],
-   "vol24": 1594,
+   "vol24": 2164,
    "end": "2026-12-31",
    "slug": "nvidias-market-cap-end-of-2026",
    "history": [
@@ -2555,6 +2563,10 @@
     [
      "2026-12-03",
      0.0655
+    ],
+    [
+     "2026-12-05",
+     0.05
     ]
    ]
   },
@@ -2563,14 +2575,14 @@
    "outcomes": [
     {
      "name": "Yes",
-     "price": 0.0055
+     "price": 0.0065
     },
     {
      "name": "No",
-     "price": 0.9945
+     "price": 0.9935
     }
    ],
-   "vol24": 2858,
+   "vol24": 3428,
    "end": "2026-12-31",
    "slug": "nvidias-market-cap-end-of-2026",
    "history": [
@@ -3029,6 +3041,10 @@
     [
      "2026-12-03",
      0.0025
+    ],
+    [
+     "2026-12-05",
+     0.0065
     ]
    ]
   },
@@ -3044,7 +3060,7 @@
      "price": 0.9985
     }
    ],
-   "vol24": 5373,
+   "vol24": 5943,
    "end": "2026-12-31",
    "slug": "nvidias-market-cap-end-of-2026",
    "history": [
@@ -3491,14 +3507,14 @@
    "outcomes": [
     {
      "name": "Yes",
-     "price": 0.0005
+     "price": 0.0015
     },
     {
      "name": "No",
-     "price": 0.9995
+     "price": 0.9985
     }
    ],
-   "vol24": 258,
+   "vol24": 890,
    "end": "2026-12-31",
    "slug": "nvidias-market-cap-end-of-2026",
    "history": [
@@ -3953,6 +3969,10 @@
     [
      "2026-12-03",
      0.0015
+    ],
+    [
+     "2026-12-05",
+     0.0015
     ]
    ]
   },
@@ -3961,14 +3981,14 @@
    "outcomes": [
     {
      "name": "Yes",
-     "price": 0.0005
+     "price": 0.0015
     },
     {
      "name": "No",
-     "price": 0.9995
+     "price": 0.9985
     }
    ],
-   "vol24": 27349,
+   "vol24": 32144,
    "end": "2026-12-31",
    "slug": "nvidias-market-cap-end-of-2026",
    "history": [
@@ -4407,6 +4427,10 @@
     [
      "2026-12-03",
      0.0015
+    ],
+    [
+     "2026-12-05",
+     0.0015
     ]
    ]
   },
@@ -4422,7 +4446,7 @@
      "price": 1.0
     }
    ],
-   "vol24": 23994,
+   "vol24": 22230,
    "end": "2026-04-01",
    "slug": "ai-bubble-burst-by",
    "history": [
@@ -4957,14 +4981,14 @@
    "outcomes": [
     {
      "name": "Yes",
-     "price": 0.2925
+     "price": 0.298
     },
     {
      "name": "No",
-     "price": 0.7075
+     "price": 0.702
     }
    ],
-   "vol24": 19727,
+   "vol24": 18064,
    "end": "2027-01-01",
    "slug": "ai-bubble-burst-by",
    "history": [
@@ -6454,7 +6478,7 @@
     ],
     [
      "2026-12-05",
-     0.2925
+     0.298
     ]
    ]
   },
@@ -6470,7 +6494,7 @@
      "price": 1.0
     }
    ],
-   "vol24": 23994,
+   "vol24": 22230,
    "end": "2026-01-01",
    "slug": "ai-bubble-burst-by",
    "history": [
@@ -6656,7 +6680,7 @@
      "price": 0.55
     }
    ],
-   "vol24": 4267,
+   "vol24": 4166,
    "end": "2027-07-01",
    "slug": "ai-bubble-burst-by",
    "history": [
@@ -6911,10 +6935,6 @@
     [
      "2026-12-03",
      0.325
-    ],
-    [
-     "2026-12-05",
-     0.45
     ]
    ]
   },
@@ -6930,7 +6950,7 @@
      "price": 1.0
     }
    ],
-   "vol24": 4760,
+   "vol24": 4638,
    "end": "2026-07-01",
    "slug": "us-iran-final-nuclear-deal-by-20260621201254412",
    "history": [
@@ -6988,7 +7008,7 @@
      "price": 1.0
     }
    ],
-   "vol24": 118793,
+   "vol24": 86092,
    "end": "2026-07-25",
    "slug": "us-announces-end-of-iranian-blockade-byptptpt-20260713152715080",
    "history": [
@@ -7054,7 +7074,7 @@
      "price": 1.0
     }
    ],
-   "vol24": 629139,
+   "vol24": 633191,
    "end": "2026-11-08",
    "slug": "us-x-iran-effective-ceasefire-begins-by-2-week-pause-20261108",
    "history": [
@@ -7104,7 +7124,7 @@
      "price": 0.964
     }
    ],
-   "vol24": 445,
+   "vol24": 266,
    "end": "2027-02-01",
    "slug": "strait-of-hormuz-traffic-returns-to-normal-byptptpt",
    "history": [
@@ -7187,14 +7207,14 @@
    "outcomes": [
     {
      "name": "Yes",
-     "price": 0.9815
+     "price": 0.9825
     },
     {
      "name": "No",
-     "price": 0.0185
+     "price": 0.0175
     }
    ],
-   "vol24": 262905,
+   "vol24": 266524,
    "end": "2026-12-10",
    "slug": "another-fed-rate-hike-in-2026",
    "history": [
@@ -7477,6 +7497,10 @@
     [
      "2026-12-03",
      0.988
+    ],
+    [
+     "2026-12-05",
+     0.9825
     ]
    ]
   },
@@ -8092,7 +8116,7 @@
      "price": 0.9985
     }
    ],
-   "vol24": 1137180,
+   "vol24": 1210430,
    "end": "2026-12-09",
    "slug": "fed-decision-in-december-20260729232808632",
    "history": [
@@ -8582,7 +8606,7 @@
      "price": 0.785
     }
    ],
-   "vol24": 8199,
+   "vol24": 7749,
    "end": "2026-12-13",
    "slug": "government-shutdown-by",
    "history": [
@@ -8721,6 +8745,10 @@
     [
      "2026-12-03",
      0.19
+    ],
+    [
+     "2026-12-05",
+     0.215
     ]
    ]
   },
@@ -9016,7 +9044,7 @@
      "price": 1.0
     }
    ],
-   "vol24": 14512,
+   "vol24": 16764,
    "end": "2026-12-01",
    "slug": "another-nvidia-board-member-announced-resignation-or-removal-byptptpt",
    "history": [
@@ -9095,14 +9123,14 @@
    "outcomes": [
     {
      "name": "Yes",
-     "price": 0.1425
+     "price": 0.1665
     },
     {
      "name": "No",
-     "price": 0.8575
+     "price": 0.8335
     }
    ],
-   "vol24": 252686,
+   "vol24": 275162,
    "end": "2027-01-01",
    "slug": "jensen-huang-out-as-nvidia-ceo-again-byptptpt",
    "history": [
@@ -9141,6 +9169,10 @@
     [
      "2026-12-03",
      0.0355
+    ],
+    [
+     "2026-12-05",
+     0.1665
     ]
    ]
   },
