@@ -40,6 +40,51 @@ def get_fred(sid):
         except (ValueError,KeyError): pass
     return sid,out
 
+# 备用源：Yahoo 对个别符号（^NDX/^RUT/GBPUSD=X）长期不稳定，失败时回退。
+# ^NDX→FRED纳斯达克综指 · ^RUT→Nasdaq API的IWM(罗素2000ETF) · GBPUSD→Frankfurter(ECB)
+def get_backup(sym):
+    try:
+        if sym=='^NDX':
+            r=S.get('https://fred.stlouisfed.org/graph/fredgraph.csv?id=NASDAQCOM&cosd=2026-01-01',timeout=35)
+            out=[]
+            for row in csv.DictReader(io.StringIO(r.text)):
+                try: out.append([row['observation_date'],round(float(row['NASDAQCOM']),4)])
+                except (ValueError,KeyError): pass
+            return out
+        if sym=='^RUT':
+            r=S.get('https://api.nasdaq.com/api/quote/IWM/historical?assetclass=etf&fromdate=2026-01-01&limit=400',timeout=35,
+                    headers={'Accept':'application/json','User-Agent':'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36'})
+            rows=r.json().get('data',{}).get('tradesTable',{}).get('rows',[])
+            out=[]
+            for x in rows:
+                try:
+                    d=datetime.datetime.strptime(x['date'],'%m/%d/%Y').strftime('%Y-%m-%d')
+                    out.append([d,round(float(x['close'].replace(',','')),4)])
+                except Exception: pass
+            return sorted(out)
+        if sym=='GBPUSD=X':
+            r=S.get('https://api.frankfurter.app/2026-01-01..?from=GBP&to=USD',timeout=35)
+            rates=r.json().get('rates',{})
+            return [[d,rates[d]['USD']] for d in sorted(rates)]
+    except Exception:
+        return []
+    return []
+
+def rescale_merge(cur,bk):
+    """把备用源数值按比例缩放到与现有序列末日衔接，只追加现有序列之后的新日期，保持全序列单位一致。"""
+    if not bk: return cur
+    if not cur: return bk
+    last_d,last_v=cur[-1]
+    prev=None
+    for d,v in bk:
+        if d<=last_d: prev=v
+        else: break
+    if prev is None or prev==0: return cur
+    ratio=last_v/prev
+    have={p[0] for p in cur}
+    add=[[d,round(v*ratio,6)] for d,v in bk if d>last_d and d not in have]
+    return cur+add
+
 def get_yahoo(item):
     key,sym=item
     u='https://query1.finance.yahoo.com/v8/finance/chart/'+requests.utils.quote(sym,safe='')+'?range=5y&interval=1d'
@@ -53,7 +98,10 @@ def get_yahoo(item):
             r=None
             time.sleep(2 + attempt * 2)
     if r is None:
-        raise ValueError('yahoo fetch failed after retries: '+sym)
+        merged=rescale_merge(data.get(key,[]),get_backup(sym))
+        if not merged:
+            raise ValueError('yahoo+backup fetch failed: '+sym)
+        return key,merged
     result=r.json()['chart']['result'][0]
     ts=result.get('timestamp') or []
     close=result['indicators']['quote'][0]['close']
