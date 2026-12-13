@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-12 10:54 BJT",
+ "asof": "2026-12-13 09:36 BJT",
  "src": "L2·Yahoo Finance 服务端快照(每2小时)",
  "quotes": {
   "VIXCLS": {
@@ -28,41 +28,41 @@
   },
   "Y_GOLD": {
    "sym": "GC=F",
-   "price": 3753.4,
-   "chg": -31.4,
-   "chg_pct": -0.83,
+   "price": 3743.7,
+   "chg": -41.1,
+   "chg_pct": -1.086,
    "time": "2026-12-11 21:59 UTC",
    "currency": "USD"
   },
   "Y_SLV": {
    "sym": "SI=F",
-   "price": 43.885,
-   "chg": -0.749,
-   "chg_pct": -1.678,
+   "price": 43.682,
+   "chg": -0.952,
+   "chg_pct": -2.133,
    "time": "2026-12-11 21:59 UTC",
    "currency": "USD"
   },
   "DCOILWTICO": {
    "sym": "CL=F",
-   "price": 76.95,
-   "chg": -4.64,
-   "chg_pct": -5.687,
+   "price": 77.2,
+   "chg": -4.39,
+   "chg_pct": -5.381,
    "time": "2026-12-11 21:59 UTC",
    "currency": "USD"
   },
   "DCOILBRENTEU": {
    "sym": "BZ=F",
-   "price": 82.74,
-   "chg": -7.15,
-   "chg_pct": -7.954,
+   "price": 83.04,
+   "chg": -6.85,
+   "chg_pct": -7.62,
    "time": "2026-12-11 21:59 UTC",
    "currency": "USD"
   },
   "Y_COPPER": {
    "sym": "HG=F",
-   "price": 5.489,
-   "chg": 0.02,
-   "chg_pct": 0.366,
+   "price": 5.464,
+   "chg": -0.005,
+   "chg_pct": -0.091,
    "time": "2026-12-11 21:59 UTC",
    "currency": "USD"
   },
@@ -108,10 +108,10 @@
   },
   "Y_BTC": {
    "sym": "BTC-USD",
-   "price": 47350.97,
-   "chg": 53.45,
-   "chg_pct": 0.113,
-   "time": "2026-12-12 02:54 UTC",
+   "price": 47809.96,
+   "chg": -2610.17,
+   "chg_pct": -5.177,
+   "time": "2026-12-13 01:36 UTC",
    "currency": "USD"
   }
  }
