@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-13 09:36 BJT",
+ "asof": "2026-12-14 09:26 BJT",
  "src": "L2·Yahoo Finance 服务端快照(每2小时)",
  "quotes": {
   "VIXCLS": {
@@ -28,66 +28,66 @@
   },
   "Y_GOLD": {
    "sym": "GC=F",
-   "price": 3743.7,
-   "chg": -41.1,
-   "chg_pct": -1.086,
-   "time": "2026-12-11 21:59 UTC",
+   "price": 3751.4,
+   "chg": -45.7,
+   "chg_pct": -1.204,
+   "time": "2026-12-14 01:16 UTC",
    "currency": "USD"
   },
   "Y_SLV": {
    "sym": "SI=F",
-   "price": 43.682,
-   "chg": -0.952,
-   "chg_pct": -2.133,
-   "time": "2026-12-11 21:59 UTC",
+   "price": 43.825,
+   "chg": -1.099,
+   "chg_pct": -2.446,
+   "time": "2026-12-14 01:16 UTC",
    "currency": "USD"
   },
   "DCOILWTICO": {
    "sym": "CL=F",
-   "price": 77.2,
-   "chg": -4.39,
-   "chg_pct": -5.381,
-   "time": "2026-12-11 21:59 UTC",
+   "price": 77.55,
+   "chg": -4.74,
+   "chg_pct": -5.76,
+   "time": "2026-12-14 01:16 UTC",
    "currency": "USD"
   },
   "DCOILBRENTEU": {
    "sym": "BZ=F",
-   "price": 83.04,
-   "chg": -6.85,
-   "chg_pct": -7.62,
-   "time": "2026-12-11 21:59 UTC",
+   "price": 83.49,
+   "chg": -7.26,
+   "chg_pct": -8.0,
+   "time": "2026-12-14 01:16 UTC",
    "currency": "USD"
   },
   "Y_COPPER": {
    "sym": "HG=F",
-   "price": 5.464,
-   "chg": -0.005,
-   "chg_pct": -0.091,
-   "time": "2026-12-11 21:59 UTC",
+   "price": 5.468,
+   "chg": -0.035,
+   "chg_pct": -0.636,
+   "time": "2026-12-14 01:16 UTC",
    "currency": "USD"
   },
   "Y_USDJPY": {
    "sym": "JPY=X",
-   "price": 161.37,
-   "chg": 0.63,
-   "chg_pct": 0.392,
-   "time": "2026-12-11 21:59 UTC",
+   "price": 161.462,
+   "chg": 1.13,
+   "chg_pct": 0.705,
+   "time": "2026-12-14 01:26 UTC",
    "currency": "JPY"
   },
   "Y_EURUSD": {
    "sym": "EURUSD=X",
-   "price": 1.0791,
-   "chg": -0.0031,
-   "chg_pct": -0.286,
-   "time": "2026-12-11 22:29 UTC",
+   "price": 1.0785,
+   "chg": -0.0086,
+   "chg_pct": -0.791,
+   "time": "2026-12-14 01:26 UTC",
    "currency": "USD"
   },
   "Y_DXY": {
    "sym": "DX-Y.NYB",
-   "price": 105.493,
-   "chg": 0.853,
-   "chg_pct": 0.815,
-   "time": "2026-12-11 21:59 UTC",
+   "price": 105.496,
+   "chg": 0.756,
+   "chg_pct": 0.722,
+   "time": "2026-12-14 01:16 UTC",
    "currency": "USD"
   },
   "Y_TNX": {
@@ -108,10 +108,10 @@
   },
   "Y_BTC": {
    "sym": "BTC-USD",
-   "price": 47809.96,
-   "chg": -2610.17,
-   "chg_pct": -5.177,
-   "time": "2026-12-13 01:36 UTC",
+   "price": 47595.2,
+   "chg": 718.57,
+   "chg_pct": 1.533,
+   "time": "2026-12-14 01:26 UTC",
    "currency": "USD"
   }
  }
