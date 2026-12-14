@@ -39,7 +39,8 @@ def main():
     out = {"source": URL, "fetchedAt": datetime.datetime.now(datetime.UTC).strftime("%Y-%m-%d %H:%M UTC")}
 
     # 页面头部更新时间
-    m = re.search(r"更新于[:：]\s*([0-9\-: ]+UTC)", clean(soup.get_text(" ", strip=True)))
+    m = re.search(r"(?:更新于|Updated)[:：]?\s*((?:20\d\d)-\d\d-\d\d\s+\d\d:\d\d\s*UTC)",
+                  clean(soup.get_text(" ", strip=True))) or         re.search(r"((?:20\d\d)-\d\d-\d\d\s+\d\d:\d\d\s*UTC)", clean(soup.get_text(" ", strip=True)))
     if m:
         out["updated"] = m.group(1)
 
@@ -93,6 +94,12 @@ def main():
         out["fsi"] = {"value": clean(v.get_text()) if v else None,
                       "status": clean(b.get_text()) if b else None,
                       "sub": clean(s.get_text()) if s else None}
+    if not out.get("fsi") or not out["fsi"].get("value"):
+        t = clean(soup.get_text(" ", strip=True))
+        mf = re.search(r"资金压力指数\s*(\d+(?:\.\d+)?)\s*\(\s*([^,()]+)", t)
+        if mf:
+            out["fsi"] = {"value": mf.group(1), "status": mf.group(2).strip(),
+                          "sub": "源站改版后取自关键结论"}
 
     # LPI 流动性压力指数
     lpi = soup.select_one("#sec-lpi")
@@ -102,6 +109,12 @@ def main():
         regime = re.search(r"(High|Low|Rising|Falling|Stable)[·\s]*([A-Za-z]+)?", txt)
         out["lpi"] = {"value": mv.group(1) if mv else None,
                       "regime": clean(" ".join(x for x in (regime.groups() if regime else []) if x)) or None}
+    if not out.get("lpi") or not out["lpi"].get("value"):
+        t = clean(soup.get_text(" ", strip=True))
+        ml = re.search(r"LPI\s*(\d+(?:\.\d+)?)\s*(?:对比|vs\.?)\s*(\d+(?:\.\d+)?)\s*前一周\s*\(([+\-\d.]+)\s*点\)[,，]?\s*(?:regime\s*)?([A-Za-z]+)?", t)
+        if ml:
+            out["lpi"] = {"value": ml.group(1), "prev": ml.group(2), "chg": ml.group(3),
+                          "regime": clean(" ".join(x for x in ml.groups()[3:] if x)) or None}
 
     # 资金压力三支柱 & 压力位置
     fp = soup.select_one("#sec-funding")
