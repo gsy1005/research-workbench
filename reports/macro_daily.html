@@ -589,7 +589,7 @@ var KV_ROWS = [
 fetch('../data/releases_recent.json?v='+Date.now()).then(function(r){return r.ok?r.json():null;}).then(function(R){
   var g = document.getElementById('relGrid'); if(!g) return;
   var items = (R && R.items) || [];
-  if(!items.length){ g.innerHTML = '<div class="rel-card">近日发布数据读取中…（随快讯管线自动收集）</div>'; return; }
+  if(!items.length){ g.innerHTML = '<div class="rel-card">本周暂无新识别到的发布数据（快讯管线每30分钟自动扫描，非农/CPI/PPI/PCE/FOMC 发布当晚自动出现）</div>'; return; }
   /* 解读规则：指标分类 → 高于预期意味着什么 */
   function clsOf(n){
     if(/CPI|PPI|PCE|通胀|物价指数|通胀预期/.test(n)) return 'inf';
