@@ -1,6 +1,6 @@
 {
  "source": "Polymarket Gamma/CLOB API（GitHub Actions每日更新）",
- "fetched_at": "2026-12-16T12:15:55.129847Z",
+ "fetched_at": "2026-12-16T19:33:20.859230Z",
  "markets": [
   {
    "question": "Will Colette Kress be the next CEO of NVIDIA?",
@@ -1629,14 +1629,14 @@
    "outcomes": [
     {
      "name": "Yes",
-     "price": 0.9715
+     "price": 0.967
     },
     {
      "name": "No",
-     "price": 0.0285
+     "price": 0.033
     }
    ],
-   "vol24": 1314,
+   "vol24": 1400,
    "end": "2026-12-31",
    "slug": "nvidias-market-cap-end-of-2026",
    "history": [
@@ -2138,7 +2138,7 @@
     ],
     [
      "2026-12-16",
-     0.9715
+     0.967
     ]
    ]
   },
@@ -2147,14 +2147,14 @@
    "outcomes": [
     {
      "name": "Yes",
-     "price": 0.0225
+     "price": 0.027
     },
     {
      "name": "No",
-     "price": 0.9775
+     "price": 0.973
     }
    ],
-   "vol24": 3087,
+   "vol24": 3565,
    "end": "2026-12-31",
    "slug": "nvidias-market-cap-end-of-2026",
    "history": [
@@ -2648,7 +2648,7 @@
     ],
     [
      "2026-12-16",
-     0.0225
+     0.027
     ]
    ]
   },
@@ -2657,14 +2657,14 @@
    "outcomes": [
     {
      "name": "Yes",
-     "price": 0.009
+     "price": 0.0095
     },
     {
      "name": "No",
-     "price": 0.991
+     "price": 0.9905
     }
    ],
-   "vol24": 310,
+   "vol24": 410,
    "end": "2026-12-31",
    "slug": "nvidias-market-cap-end-of-2026",
    "history": [
@@ -3142,7 +3142,7 @@
     ],
     [
      "2026-12-16",
-     0.009
+     0.0095
     ]
    ]
   },
@@ -3158,7 +3158,7 @@
      "price": 0.9985
     }
    ],
-   "vol24": 288,
+   "vol24": 838,
    "end": "2026-12-31",
    "slug": "nvidias-market-cap-end-of-2026",
    "history": [
@@ -3669,14 +3669,14 @@
    "outcomes": [
     {
      "name": "Yes",
-     "price": 0.003
+     "price": 0.0025
     },
     {
      "name": "No",
-     "price": 0.997
+     "price": 0.9975
     }
    ],
-   "vol24": 9655,
+   "vol24": 10079,
    "end": "2026-12-31",
    "slug": "nvidias-market-cap-end-of-2026",
    "history": [
@@ -4154,7 +4154,7 @@
     ],
     [
      "2026-12-16",
-     0.003
+     0.0025
     ]
    ]
   },
@@ -4170,7 +4170,7 @@
      "price": 0.9995
     }
    ],
-   "vol24": 14656,
+   "vol24": 16291,
    "end": "2026-12-31",
    "slug": "nvidias-market-cap-end-of-2026",
    "history": [
@@ -4684,7 +4684,7 @@
      "price": 0.9995
     }
    ],
-   "vol24": 14656,
+   "vol24": 16291,
    "end": "2026-12-31",
    "slug": "nvidias-market-cap-end-of-2026",
    "history": [
@@ -5182,7 +5182,7 @@
      "price": 1.0
     }
    ],
-   "vol24": 781315,
+   "vol24": 631594,
    "end": "2026-04-01",
    "slug": "ai-bubble-burst-by",
    "history": [
@@ -5748,7 +5748,7 @@
      "price": 0.0
     }
    ],
-   "vol24": 670100,
+   "vol24": 536421,
    "end": "2027-01-01",
    "slug": "ai-bubble-burst-by",
    "history": [
@@ -7294,7 +7294,7 @@
      "price": 1.0
     }
    ],
-   "vol24": 781315,
+   "vol24": 631594,
    "end": "2026-01-01",
    "slug": "ai-bubble-burst-by",
    "history": [
@@ -7504,7 +7504,7 @@
      "price": 0.0
     }
    ],
-   "vol24": 111215,
+   "vol24": 95047,
    "end": "2027-07-01",
    "slug": "ai-bubble-burst-by",
    "history": [
@@ -7807,24 +7807,24 @@
    ]
   },
   {
-   "question": " Iran agrees to end enrichment of uranium by December 31?",
+   "question": "US-Iran Final Nuclear Deal by June 30, 2026?",
    "outcomes": [
     {
      "name": "Yes",
-     "price": 0.0045
+     "price": 0.0
     },
     {
      "name": "No",
-     "price": 0.9955
+     "price": 1.0
     }
    ],
-   "vol24": 8735,
-   "end": "2027-01-01",
-   "slug": "iran-agrees-to-end-enrichment-of-uranium-by-december-31",
+   "vol24": 51251,
+   "end": "2026-07-01",
+   "slug": "us-iran-final-nuclear-deal-by-20260621201254412",
    "history": [
     [
      "2026-12-16",
-     0.0045
+     0.0
     ]
    ]
   },
@@ -7840,7 +7840,7 @@
      "price": 1.0
     }
    ],
-   "vol24": 85598,
+   "vol24": 64550,
    "end": "2026-07-25",
    "slug": "us-announces-end-of-iranian-blockade-byptptpt-20260713152715080",
    "history": [
@@ -7870,7 +7870,7 @@
      "price": 0.0
     }
    ],
-   "vol24": 247126,
+   "vol24": 239435,
    "end": "2026-07-18",
    "slug": "israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963",
    "history": [
@@ -7885,14 +7885,14 @@
    "outcomes": [
     {
      "name": "Yes",
-     "price": 0.004
+     "price": 0.0045
     },
     {
      "name": "No",
-     "price": 0.996
+     "price": 0.9955
     }
    ],
-   "vol24": 34905,
+   "vol24": 28000,
    "end": "2027-01-01",
    "slug": "strait-of-hormuz-traffic-returns-to-normal-by-december-31",
    "history": [
@@ -8730,7 +8730,7 @@
     ],
     [
      "2026-12-16",
-     0.004
+     0.0045
     ]
    ]
   },
@@ -8959,20 +8959,20 @@
    "outcomes": [
     {
      "name": "Yes",
-     "price": 0.335
+     "price": 0.37
     },
     {
      "name": "No",
-     "price": 0.665
+     "price": 0.63
     }
    ],
-   "vol24": 1662,
+   "vol24": 1740,
    "end": "2027-12-31",
    "slug": "us-recession-by-end-of-2027-20260807185409760",
    "history": [
     [
      "2026-12-16",
-     0.335
+     0.37
     ]
    ]
   },
@@ -8981,14 +8981,14 @@
    "outcomes": [
     {
      "name": "Yes",
-     "price": 0.0065
+     "price": 0.0075
     },
     {
      "name": "No",
-     "price": 0.9935
+     "price": 0.9925
     }
    ],
-   "vol24": 205255,
+   "vol24": 136842,
    "end": "2027-01-28",
    "slug": "fed-decision-in-january-20260729233815502",
    "history": [
@@ -9490,7 +9490,7 @@
     ],
     [
      "2026-12-16",
-     0.0065
+     0.0075
     ]
    ]
   },
@@ -9506,7 +9506,7 @@
      "price": 1.0
     }
    ],
-   "vol24": 5376,
+   "vol24": 4797,
    "end": "2026-12-13",
    "slug": "government-shutdown-by",
    "history": [
@@ -9704,7 +9704,7 @@
      "price": 0.0015
     }
    ],
-   "vol24": 2896,
+   "vol24": 2456,
    "end": "2026-12-19",
    "slug": "trump-approval-rating-at-least-on-december-18",
    "history": [
@@ -10029,7 +10029,7 @@
    ]
   },
   {
-   "question": "Another NVIDIA board member announced resignation or removal by November 30, 2026?",
+   "question": "Will NVIDIA close below its pre-Jensen return closing low by November 27, 2026?",
    "outcomes": [
     {
      "name": "Yes",
@@ -10040,14 +10040,10 @@
      "price": 1.0
     }
    ],
-   "vol24": 25055,
-   "end": "2026-12-01",
-   "slug": "another-nvidia-board-member-announced-resignation-or-removal-byptptpt",
+   "vol24": 15051,
+   "end": "2026-11-28",
+   "slug": "nvidia-below-pre-jensen-return-closing-low-by",
    "history": [
-    [
-     "2026-12-15",
-     0.0
-    ],
     [
      "2026-12-16",
      0.0
@@ -10066,7 +10062,7 @@
      "price": 1.0
     }
    ],
-   "vol24": 422296,
+   "vol24": 438469,
    "end": "2027-01-01",
    "slug": "how-many-jensen-huang-affairs-will-be-reported-by-december-31",
    "history": [
