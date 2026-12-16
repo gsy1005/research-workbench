@@ -1,6 +1,6 @@
 {
  "source": "Polymarket Gamma/CLOB API（GitHub Actions每日更新）",
- "fetched_at": "2026-12-16T04:28:13.626000Z",
+ "fetched_at": "2026-12-16T06:06:34.655673Z",
  "markets": [
   {
    "question": "Will Colette Kress be the next CEO of NVIDIA?",
@@ -1629,14 +1629,14 @@
    "outcomes": [
     {
      "name": "Yes",
-     "price": 0.97
+     "price": 0.9745
     },
     {
      "name": "No",
-     "price": 0.03
+     "price": 0.0255
     }
    ],
-   "vol24": 1322,
+   "vol24": 1123,
    "end": "2026-12-31",
    "slug": "nvidias-market-cap-end-of-2026",
    "history": [
@@ -2138,7 +2138,7 @@
     ],
     [
      "2026-12-16",
-     0.97
+     0.9745
     ]
    ]
   },
@@ -2154,7 +2154,7 @@
      "price": 0.9705
     }
    ],
-   "vol24": 2691,
+   "vol24": 2604,
    "end": "2026-12-31",
    "slug": "nvidias-market-cap-end-of-2026",
    "history": [
@@ -2664,7 +2664,7 @@
      "price": 0.9905
     }
    ],
-   "vol24": 479,
+   "vol24": 409,
    "end": "2026-12-31",
    "slug": "nvidias-market-cap-end-of-2026",
    "history": [
@@ -3158,7 +3158,7 @@
      "price": 0.9985
     }
    ],
-   "vol24": 203,
+   "vol24": 133,
    "end": "2026-12-31",
    "slug": "nvidias-market-cap-end-of-2026",
    "history": [
@@ -3676,7 +3676,7 @@
      "price": 0.9995
     }
    ],
-   "vol24": 4695,
+   "vol24": 4269,
    "end": "2026-12-31",
    "slug": "nvidias-market-cap-end-of-2026",
    "history": [
@@ -4170,7 +4170,7 @@
      "price": 0.9995
     }
    ],
-   "vol24": 4695,
+   "vol24": 4269,
    "end": "2026-12-31",
    "slug": "nvidias-market-cap-end-of-2026",
    "history": [
@@ -4684,7 +4684,7 @@
      "price": 0.9995
     }
    ],
-   "vol24": 4695,
+   "vol24": 4269,
    "end": "2026-12-31",
    "slug": "nvidias-market-cap-end-of-2026",
    "history": [
@@ -5182,7 +5182,7 @@
      "price": 1.0
     }
    ],
-   "vol24": 752339,
+   "vol24": 795077,
    "end": "2026-04-01",
    "slug": "ai-bubble-burst-by",
    "history": [
@@ -5741,14 +5741,14 @@
    "outcomes": [
     {
      "name": "Yes",
-     "price": 0.9995
+     "price": 1.0
     },
     {
      "name": "No",
-     "price": 0.0005
+     "price": 0.0
     }
    ],
-   "vol24": 639834,
+   "vol24": 682875,
    "end": "2027-01-01",
    "slug": "ai-bubble-burst-by",
    "history": [
@@ -7278,7 +7278,7 @@
     ],
     [
      "2026-12-16",
-     0.9995
+     1.0
     ]
    ]
   },
@@ -7294,7 +7294,7 @@
      "price": 1.0
     }
    ],
-   "vol24": 752339,
+   "vol24": 795077,
    "end": "2026-01-01",
    "slug": "ai-bubble-burst-by",
    "history": [
@@ -7497,14 +7497,14 @@
    "outcomes": [
     {
      "name": "Yes",
-     "price": 0.9995
+     "price": 1.0
     },
     {
      "name": "No",
-     "price": 0.0005
+     "price": 0.0
     }
    ],
-   "vol24": 112506,
+   "vol24": 112201,
    "end": "2027-07-01",
    "slug": "ai-bubble-burst-by",
    "history": [
@@ -7802,7 +7802,7 @@
     ],
     [
      "2026-12-16",
-     0.9995
+     1.0
     ]
    ]
   },
@@ -7856,7 +7856,7 @@
      "price": 1.0
     }
    ],
-   "vol24": 85318,
+   "vol24": 89387,
    "end": "2026-07-25",
    "slug": "us-announces-end-of-iranian-blockade-byptptpt-20260713152715080",
    "history": [
@@ -7886,7 +7886,7 @@
      "price": 0.0
     }
    ],
-   "vol24": 243639,
+   "vol24": 262826,
    "end": "2026-07-18",
    "slug": "israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963",
    "history": [
@@ -7908,7 +7908,7 @@
      "price": 0.996
     }
    ],
-   "vol24": 23622,
+   "vol24": 24116,
    "end": "2027-01-01",
    "slug": "strait-of-hormuz-traffic-returns-to-normal-by-december-31",
    "history": [
@@ -9004,7 +9004,7 @@
      "price": 0.9925
     }
    ],
-   "vol24": 355450,
+   "vol24": 272863,
    "end": "2027-01-28",
    "slug": "fed-decision-in-january-20260729233815502",
    "history": [
@@ -9522,7 +9522,7 @@
      "price": 1.0
     }
    ],
-   "vol24": 5351,
+   "vol24": 5336,
    "end": "2026-12-13",
    "slug": "government-shutdown-by",
    "history": [
@@ -9709,32 +9709,24 @@
    ]
   },
   {
-   "question": "Will Trump's approval rating be at least 35.0 on December 18, 2026?",
+   "question": "Will Trump's approval rating be less than 37.5 on December 18, 2026?",
    "outcomes": [
     {
      "name": "Yes",
-     "price": 0.9985
+     "price": 0.14
     },
     {
      "name": "No",
-     "price": 0.0015
+     "price": 0.86
     }
    ],
-   "vol24": 3550,
+   "vol24": 90,
    "end": "2026-12-19",
-   "slug": "trump-approval-rating-at-least-on-december-18",
+   "slug": "trump-approval-rating-on-december-18",
    "history": [
     [
-     "2026-12-14",
-     0.996
-    ],
-    [
-     "2026-12-15",
-     0.9985
-    ],
-    [
      "2026-12-16",
-     0.9985
+     0.14
     ]
    ]
   },
@@ -10064,7 +10056,7 @@
      "price": 1.0
     }
    ],
-   "vol24": 25758,
+   "vol24": 26163,
    "end": "2026-12-01",
    "slug": "another-nvidia-board-member-announced-resignation-or-removal-byptptpt",
    "history": [
@@ -10079,100 +10071,24 @@
    ]
   },
   {
-   "question": "Jensen Huang announced resignation or removal again by December 31, 2026?",
+   "question": "Will 3 Jensen Huang affairs be reported by December 31?",
    "outcomes": [
     {
      "name": "Yes",
-     "price": 0.0555
+     "price": 0.0
     },
     {
      "name": "No",
-     "price": 0.9445
+     "price": 1.0
     }
    ],
-   "vol24": 277046,
+   "vol24": 385833,
    "end": "2027-01-01",
-   "slug": "jensen-huang-out-as-nvidia-ceo-again-byptptpt",
+   "slug": "how-many-jensen-huang-affairs-will-be-reported-by-december-31",
    "history": [
     [
-     "2026-11-24",
-     0.047
-    ],
-    [
-     "2026-11-25",
-     0.056
-    ],
-    [
-     "2026-11-26",
-     0.0555
-    ],
-    [
-     "2026-11-27",
-     0.0525
-    ],
-    [
-     "2026-11-28",
-     0.087
-    ],
-    [
-     "2026-11-29",
-     0.0675
-    ],
-    [
-     "2026-12-01",
-     0.056
-    ],
-    [
-     "2026-12-02",
-     0.0345
-    ],
-    [
-     "2026-12-03",
-     0.0355
-    ],
-    [
-     "2026-12-06",
-     0.1645
-    ],
-    [
-     "2026-12-07",
-     0.1185
-    ],
-    [
-     "2026-12-08",
-     0.101
-    ],
-    [
-     "2026-12-09",
-     0.1205
-    ],
-    [
-     "2026-12-10",
-     0.0585
-    ],
-    [
-     "2026-12-11",
-     0.0525
-    ],
-    [
-     "2026-12-12",
-     0.0445
-    ],
-    [
-     "2026-12-13",
-     0.0475
-    ],
-    [
-     "2026-12-14",
-     0.0455
-    ],
-    [
-     "2026-12-15",
-     0.0405
-    ],
-    [
      "2026-12-16",
-     0.0555
+     0.0
     ]
    ]
   },
