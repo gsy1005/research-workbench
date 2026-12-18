@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18 15:57",
+ "updated": "2026-12-18 17:56",
  "asof": "2026-12-18",
  "regime": {
   "stage": 2,
@@ -7,7 +7,7 @@
   "desc": "ON RRP近枯竭→银行准备金边际定价, TGCR/SOFR对供给冲击更敏感(缩表阶段2)"
  },
  "stress": {
-  "value": 63.3,
+  "value": 63.1,
   "n_comp": 9,
   "components": [
    {
@@ -28,7 +28,7 @@
    {
     "id": "BAMLH0A0HYM2",
     "name": "高收益OAS",
-    "pct": 97.8
+    "pct": 95.9
    },
    {
     "id": "VIXCLS",
@@ -38,7 +38,7 @@
    {
     "id": "MOVE_X",
     "name": "MOVE(债市波动)",
-    "pct": 41.7
+    "pct": 42.1
    },
    {
     "id": "NETLIQ",
@@ -76,8 +76,8 @@
    {
     "id": "BAMLH0A0HYM2",
     "name": "高收益OAS",
-    "z": 2.55,
-    "chg63": 1.21,
+    "z": 2.2,
+    "chg63": 1.05,
     "triggered": true
    },
    {
@@ -90,8 +90,8 @@
    {
     "id": "MOVE_X",
     "name": "MOVE",
-    "z": 0.48,
-    "chg63": 7.11,
+    "z": 0.74,
+    "chg63": 11.964,
     "triggered": false
    }
   ],
@@ -215,21 +215,21 @@
   {
    "id": "hy",
    "name": "高收益债OAS",
-   "val": 3.89,
+   "val": 3.71,
    "unit": "%",
-   "date": "2026-12-16",
-   "chg": -0.02,
-   "pct": 97.8,
+   "date": "2026-12-17",
+   "chg": -0.18,
+   "pct": 95.9,
    "key": "BAMLH0A0HYM2"
   },
   {
    "id": "move",
    "name": "MOVE美债波动率(债市)",
-   "val": 87.84,
+   "val": 88.18,
    "unit": "点",
-   "date": "2026-12-17",
-   "chg": 1.28,
-   "pct": 41.7,
+   "date": "2026-12-18",
+   "chg": 0.34,
+   "pct": 42.1,
    "key": "MOVE_X"
   },
   {
