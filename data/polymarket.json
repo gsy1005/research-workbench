@@ -1,6 +1,6 @@
 {
  "source": "Polymarket Gamma/CLOB API（GitHub Actions每日更新）",
- "fetched_at": "2026-12-23T07:06:04.278361Z",
+ "fetched_at": "2026-12-23T16:47:22.611454Z",
  "markets": [
   {
    "question": "Will Colette Kress be the next CEO of NVIDIA?",
@@ -2161,14 +2161,14 @@
    "outcomes": [
     {
      "name": "Yes",
-     "price": 0.9625
+     "price": 0.963
     },
     {
      "name": "No",
-     "price": 0.0375
+     "price": 0.037
     }
    ],
-   "vol24": 11799,
+   "vol24": 2995,
    "end": "2026-12-31",
    "slug": "nvidias-market-cap-end-of-2026",
    "history": [
@@ -2698,7 +2698,7 @@
     ],
     [
      "2026-12-23",
-     0.9625
+     0.963
     ]
    ]
   },
@@ -2707,14 +2707,14 @@
    "outcomes": [
     {
      "name": "Yes",
-     "price": 0.0365
+     "price": 0.029
     },
     {
      "name": "No",
-     "price": 0.9635
+     "price": 0.971
     }
    ],
-   "vol24": 1176,
+   "vol24": 1190,
    "end": "2026-12-31",
    "slug": "nvidias-market-cap-end-of-2026",
    "history": [
@@ -3236,7 +3236,7 @@
     ],
     [
      "2026-12-23",
-     0.0365
+     0.029
     ]
    ]
   },
@@ -3245,14 +3245,14 @@
    "outcomes": [
     {
      "name": "Yes",
-     "price": 0.0065
+     "price": 0.006
     },
     {
      "name": "No",
-     "price": 0.9935
+     "price": 0.994
     }
    ],
-   "vol24": 2228,
+   "vol24": 334,
    "end": "2026-12-31",
    "slug": "nvidias-market-cap-end-of-2026",
    "history": [
@@ -3758,7 +3758,7 @@
     ],
     [
      "2026-12-23",
-     0.0065
+     0.006
     ]
    ]
   },
@@ -3774,7 +3774,7 @@
      "price": 0.9995
     }
    ],
-   "vol24": 7853,
+   "vol24": 4518,
    "end": "2026-12-31",
    "slug": "nvidias-market-cap-end-of-2026",
    "history": [
@@ -4320,7 +4320,7 @@
      "price": 0.9995
     }
    ],
-   "vol24": 23055,
+   "vol24": 4518,
    "end": "2026-12-31",
    "slug": "nvidias-market-cap-end-of-2026",
    "history": [
@@ -4842,7 +4842,7 @@
      "price": 0.9995
     }
    ],
-   "vol24": 23055,
+   "vol24": 4518,
    "end": "2026-12-31",
    "slug": "nvidias-market-cap-end-of-2026",
    "history": [
@@ -5384,7 +5384,7 @@
      "price": 0.9995
     }
    ],
-   "vol24": 23055,
+   "vol24": 4518,
    "end": "2026-12-31",
    "slug": "nvidias-market-cap-end-of-2026",
    "history": [
@@ -8658,13 +8658,61 @@
      "price": 1.0
     }
    ],
-   "vol24": 37271,
+   "vol24": 36887,
    "end": "2026-07-01",
    "slug": "us-iran-final-nuclear-deal-by-20260621201254412",
    "history": [
     [
      "2026-12-23",
      0.0
+    ]
+   ]
+  },
+  {
+   "question": "US announces end of Iranian blockade by July 24, 2026?",
+   "outcomes": [
+    {
+     "name": "Yes",
+     "price": 0.0
+    },
+    {
+     "name": "No",
+     "price": 1.0
+    }
+   ],
+   "vol24": 81544,
+   "end": "2026-07-25",
+   "slug": "us-announces-end-of-iranian-blockade-byptptpt-20260713152715080",
+   "history": [
+    [
+     "2026-12-23",
+     0.0
+    ]
+   ]
+  },
+  {
+   "question": "US x Iran effective ceasefire continues through December 15, 2026?",
+   "outcomes": [
+    {
+     "name": "Yes",
+     "price": 1.0
+    },
+    {
+     "name": "No",
+     "price": 0.0
+    }
+   ],
+   "vol24": 533217,
+   "end": "2026-12-16",
+   "slug": "us-iran-effective-ceasefire-continues-throughptptpt-20261130",
+   "history": [
+    [
+     "2026-12-22",
+     1.0
+    ],
+    [
+     "2026-12-23",
+     1.0
     ]
    ]
   },
@@ -8680,7 +8728,7 @@
      "price": 0.9975
     }
    ],
-   "vol24": 59862,
+   "vol24": 71792,
    "end": "2027-01-01",
    "slug": "strait-of-hormuz-traffic-returns-to-normal-by-december-31",
    "history": [
@@ -9551,32 +9599,6 @@
    ]
   },
   {
-   "question": "US x Iran effective ceasefire continues through December 15, 2026?",
-   "outcomes": [
-    {
-     "name": "Yes",
-     "price": 1.0
-    },
-    {
-     "name": "No",
-     "price": 0.0
-    }
-   ],
-   "vol24": 568650,
-   "end": "2026-12-16",
-   "slug": "us-iran-effective-ceasefire-continues-throughptptpt-20261130",
-   "history": [
-    [
-     "2026-12-22",
-     1.0
-    ],
-    [
-     "2026-12-23",
-     1.0
-    ]
-   ]
-  },
-  {
    "question": "Fed rate hike in 2026?",
    "outcomes": [
     {
@@ -9864,7 +9886,7 @@
      "price": 0.989
     }
    ],
-   "vol24": 8142,
+   "vol24": 377,
    "end": "2027-01-31",
    "slug": "us-recession-by-end-of-2026",
    "history": [
@@ -9894,7 +9916,7 @@
      "price": 0.9955
     }
    ],
-   "vol24": 60508,
+   "vol24": 137508,
    "end": "2027-01-28",
    "slug": "fed-decision-in-january-20260729233815502",
    "history": [
@@ -10440,7 +10462,7 @@
      "price": 1.0
     }
    ],
-   "vol24": 223,
+   "vol24": 236,
    "end": "2026-12-13",
    "slug": "government-shutdown-by",
    "history": [
@@ -10659,14 +10681,14 @@
    "outcomes": [
     {
      "name": "Yes",
-     "price": 0.004
+     "price": 0.0015
     },
     {
      "name": "No",
-     "price": 0.996
+     "price": 0.9985
     }
    ],
-   "vol24": 33,
+   "vol24": 58,
    "end": "2026-12-26",
    "slug": "trump-approval-rating-on-december-25",
    "history": [
@@ -10680,7 +10702,7 @@
     ],
     [
      "2026-12-23",
-     0.004
+     0.0015
     ]
    ]
   },
@@ -11094,7 +11116,7 @@
      "price": 1.0
     }
    ],
-   "vol24": 11515,
+   "vol24": 9431,
    "end": "2026-12-01",
    "slug": "another-nvidia-board-member-announced-resignation-or-removal-byptptpt",
    "history": [
@@ -11109,14 +11131,14 @@
    "outcomes": [
     {
      "name": "Yes",
-     "price": 0.0095
+     "price": 0.0075
     },
     {
      "name": "No",
-     "price": 0.9905
+     "price": 0.9925
     }
    ],
-   "vol24": 46459,
+   "vol24": 36186,
    "end": "2027-01-01",
    "slug": "jensen-huang-out-as-nvidia-ceo-again-byptptpt",
    "history": [
@@ -11146,7 +11168,7 @@
     ],
     [
      "2026-12-23",
-     0.0095
+     0.0075
     ]
    ]
   },
@@ -11155,14 +11177,14 @@
    "outcomes": [
     {
      "name": "Yes",
-     "price": 0.075
+     "price": 0.085
     },
     {
      "name": "No",
-     "price": 0.925
+     "price": 0.915
     }
    ],
-   "vol24": 200,
+   "vol24": 6744,
    "end": "2028-01-31",
    "slug": "which-ai-companies-default-before-2028",
    "history": [
@@ -11192,7 +11214,7 @@
     ],
     [
      "2026-12-23",
-     0.075
+     0.085
     ]
    ]
   },
