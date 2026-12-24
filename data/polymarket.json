@@ -1,6 +1,6 @@
 {
  "source": "Polymarket Gamma/CLOB API（GitHub Actions每日更新）",
- "fetched_at": "2026-12-24T03:41:37.907731Z",
+ "fetched_at": "2026-12-24T07:19:21.408515Z",
  "markets": [
   {
    "question": "Will Colette Kress be the next CEO of NVIDIA?",
@@ -2237,14 +2237,14 @@
    "outcomes": [
     {
      "name": "Yes",
-     "price": 0.956
+     "price": 0.9585
     },
     {
      "name": "No",
-     "price": 0.044
+     "price": 0.0415
     }
    ],
-   "vol24": 7359,
+   "vol24": 7109,
    "end": "2026-12-31",
    "slug": "nvidias-market-cap-end-of-2026",
    "history": [
@@ -2778,7 +2778,7 @@
     ],
     [
      "2026-12-24",
-     0.956
+     0.9585
     ]
    ]
   },
@@ -2794,7 +2794,7 @@
      "price": 0.97
     }
    ],
-   "vol24": 1322,
+   "vol24": 1179,
    "end": "2026-12-31",
    "slug": "nvidias-market-cap-end-of-2026",
    "history": [
@@ -3336,7 +3336,7 @@
      "price": 0.9955
     }
    ],
-   "vol24": 2531,
+   "vol24": 2546,
    "end": "2026-12-31",
    "slug": "nvidias-market-cap-end-of-2026",
    "history": [
@@ -3862,7 +3862,7 @@
      "price": 0.9995
     }
    ],
-   "vol24": 11252,
+   "vol24": 10873,
    "end": "2026-12-31",
    "slug": "nvidias-market-cap-end-of-2026",
    "history": [
@@ -4938,7 +4938,7 @@
      "price": 0.9995
     }
    ],
-   "vol24": 11252,
+   "vol24": 10873,
    "end": "2026-12-31",
    "slug": "nvidias-market-cap-end-of-2026",
    "history": [
@@ -5484,7 +5484,7 @@
      "price": 0.9995
     }
    ],
-   "vol24": 11252,
+   "vol24": 10873,
    "end": "2026-12-31",
    "slug": "nvidias-market-cap-end-of-2026",
    "history": [
@@ -8800,7 +8800,7 @@
      "price": 1.0
     }
    ],
-   "vol24": 91001,
+   "vol24": 86258,
    "end": "2026-07-25",
    "slug": "us-announces-end-of-iranian-blockade-byptptpt-20260713152715080",
    "history": [
@@ -8826,7 +8826,7 @@
      "price": 0.165
     }
    ],
-   "vol24": 26271,
+   "vol24": 31624,
    "end": "2027-02-01",
    "slug": "israel-x-iran-ceasefire-continues-throughptptpt-20261126",
    "history": [
@@ -8848,7 +8848,7 @@
      "price": 0.9975
     }
    ],
-   "vol24": 37760,
+   "vol24": 32081,
    "end": "2027-01-01",
    "slug": "strait-of-hormuz-traffic-returns-to-normal-by-december-31",
    "history": [
@@ -10011,14 +10011,14 @@
    "outcomes": [
     {
      "name": "Yes",
-     "price": 0.011
+     "price": 0.004
     },
     {
      "name": "No",
-     "price": 0.989
+     "price": 0.996
     }
    ],
-   "vol24": 4406,
+   "vol24": 88970,
    "end": "2027-01-31",
    "slug": "us-recession-by-end-of-2026",
    "history": [
@@ -10036,7 +10036,7 @@
     ],
     [
      "2026-12-24",
-     0.011
+     0.004
     ]
    ]
   },
@@ -10052,7 +10052,7 @@
      "price": 0.9955
     }
    ],
-   "vol24": 134741,
+   "vol24": 119741,
    "end": "2027-01-28",
    "slug": "fed-decision-in-january-20260729233815502",
    "history": [
@@ -10602,7 +10602,7 @@
      "price": 1.0
     }
    ],
-   "vol24": 2814,
+   "vol24": 2761,
    "end": "2026-12-13",
    "slug": "government-shutdown-by",
    "history": [
@@ -10825,11 +10825,11 @@
    "outcomes": [
     {
      "name": "Yes",
-     "price": 0.004
+     "price": 0.003
     },
     {
      "name": "No",
-     "price": 0.996
+     "price": 0.997
     }
    ],
    "vol24": 66,
@@ -10850,7 +10850,7 @@
     ],
     [
      "2026-12-24",
-     0.004
+     0.003
     ]
    ]
   },
@@ -11265,46 +11265,46 @@
    ]
   },
   {
-   "question": "DOJ criminally charges NVIDIA by December 31?",
+   "question": "Will NVIDIA resume China AI chip shipments by March 31, 2027?",
    "outcomes": [
     {
      "name": "Yes",
-     "price": 0.003
+     "price": 0.23
     },
     {
      "name": "No",
-     "price": 0.997
+     "price": 0.77
     }
    ],
-   "vol24": 82,
-   "end": "2027-01-01",
-   "slug": "nvidia-criminally-charged-by-doj-by-december-31",
+   "vol24": 5157,
+   "end": "2027-04-01",
+   "slug": "nvidia-resumes-china-ai-chip-shipments-by",
    "history": [
     [
      "2026-12-24",
-     0.003
+     0.23
     ]
    ]
   },
   {
-   "question": "Will 3 Jensen Huang affairs be reported by December 31?",
+   "question": "Jensen Huang announced resignation or removal again by December 31, 2026?",
    "outcomes": [
     {
      "name": "Yes",
-     "price": 0.0
+     "price": 0.0095
     },
     {
      "name": "No",
-     "price": 1.0
+     "price": 0.9905
     }
    ],
-   "vol24": 40407,
+   "vol24": 41375,
    "end": "2027-01-01",
-   "slug": "how-many-jensen-huang-affairs-will-be-reported-by-december-31",
+   "slug": "jensen-huang-out-as-nvidia-ceo-again-byptptpt",
    "history": [
     [
      "2026-12-24",
-     0.0
+     0.0095
     ]
    ]
   },
