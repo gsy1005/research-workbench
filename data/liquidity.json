@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-24 16:42",
+ "updated": "2026-12-24 19:16",
  "asof": "2026-12-28",
  "regime": {
   "stage": 2,
-  "onrrp_bn": 1.415,
+  "onrrp_bn": 0.85,
   "desc": "ON RRP近枯竭→银行准备金边际定价, TGCR/SOFR对供给冲击更敏感(缩表阶段2)"
  },
  "stress": {
-  "value": 56.9,
+  "value": 56.6,
   "n_comp": 9,
   "components": [
    {
@@ -28,7 +28,7 @@
    {
     "id": "BAMLH0A0HYM2",
     "name": "高收益OAS",
-    "pct": 93.1
+    "pct": 92.1
    },
    {
     "id": "VIXCLS",
@@ -38,7 +38,7 @@
    {
     "id": "MOVE_X",
     "name": "MOVE(债市波动)",
-    "pct": 39.2
+    "pct": 37.3
    },
    {
     "id": "NETLIQ",
@@ -76,8 +76,8 @@
    {
     "id": "BAMLH0A0HYM2",
     "name": "高收益OAS",
-    "z": 1.62,
-    "chg63": 0.78,
+    "z": 1.28,
+    "chg63": 0.62,
     "triggered": false
    },
    {
@@ -90,8 +90,8 @@
    {
     "id": "MOVE_X",
     "name": "MOVE",
-    "z": 0.45,
-    "chg63": 6.49,
+    "z": -0.58,
+    "chg63": -12.68,
     "triggered": false
    }
   ],
@@ -165,11 +165,11 @@
   {
    "id": "onrrp",
    "name": "ON RRP余额",
-   "val": 1.42,
+   "val": 0.85,
    "unit": "十亿$",
-   "date": "2026-12-23",
-   "chg": 1.15,
-   "pct": 24.3,
+   "date": "2026-12-24",
+   "chg": -0.57,
+   "pct": 20.2,
    "key": "RRPONTSYD"
   },
   {
@@ -197,8 +197,8 @@
    "name": "净流动性(总资产-TGA-RRP)",
    "val": 5.9,
    "unit": "万亿$",
-   "date": "2026-12-23",
-   "chg": -0.0,
+   "date": "2026-12-24",
+   "chg": 0.0,
    "pct": 45.6,
    "key": "NETLIQ"
   },
@@ -215,21 +215,21 @@
   {
    "id": "hy",
    "name": "高收益债OAS",
-   "val": 3.58,
+   "val": 3.55,
    "unit": "%",
-   "date": "2026-12-22",
-   "chg": 0.01,
-   "pct": 93.1,
+   "date": "2026-12-23",
+   "chg": -0.03,
+   "pct": 92.1,
    "key": "BAMLH0A0HYM2"
   },
   {
    "id": "move",
    "name": "MOVE美债波动率(债市)",
-   "val": 85.05,
+   "val": 82.77,
    "unit": "点",
-   "date": "2026-12-23",
-   "chg": -1.84,
-   "pct": 39.2,
+   "date": "2026-12-24",
+   "chg": -2.28,
+   "pct": 37.3,
    "key": "MOVE_X"
   },
   {
