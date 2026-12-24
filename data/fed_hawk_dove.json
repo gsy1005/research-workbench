@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-25",
  "source": "金十数据 · 美联储鹰鸽指数",
  "url": "https://www.jin10.com/minipro/index.html#/pages_plus/fedHawkDove/fedHawkDove",
  "current": {
-  "date": "2026-12-20",
+  "date": "2026-12-25",
   "score": 81,
   "label": "明显鹰派",
   "d1": 0,
-  "d7": 1
+  "d7": 0
  },
  "cme": {
   "meeting": "2027-01-27",
@@ -20,6 +20,46 @@
  },
  "members": [
   {
+   "name": "沃什",
+   "role": "主席",
+   "voter": true,
+   "score": 78,
+   "label": "偏鹰派",
+   "latest": "2026-12-09"
+  },
+  {
+   "name": "杰斐逊",
+   "role": "副主席",
+   "voter": true,
+   "score": 63,
+   "label": "偏鹰派",
+   "latest": "2026-11-19"
+  },
+  {
+   "name": "鲍曼",
+   "role": "理事",
+   "voter": true,
+   "score": 78,
+   "label": "偏鹰派",
+   "latest": "2026-12-16"
+  },
+  {
+   "name": "穆萨莱姆",
+   "role": "地区联储主席",
+   "voter": false,
+   "score": 84,
+   "label": "明显鹰派",
+   "latest": "2026-12-14"
+  },
+  {
+   "name": "威廉姆斯",
+   "role": "纽约联储主席",
+   "voter": true,
+   "score": 82,
+   "label": "明显鹰派",
+   "latest": "2026-12-18"
+  },
+  {
    "name": "鲍威尔",
    "role": "理事",
    "voter": true,
@@ -31,113 +71,17 @@
    "name": "巴尔",
    "role": "理事",
    "voter": true,
-   "score": 81,
-   "label": "明显鹰派",
+   "score": 80,
+   "label": "偏鹰派",
    "latest": "2026-11-19"
   },
   {
    "name": "保尔森",
    "role": "地区联储主席",
    "voter": true,
-   "score": 87,
+   "score": 88,
    "label": "明显鹰派",
    "latest": "2026-11-20"
-  },
-  {
-   "name": "鲍曼",
-   "role": "理事",
-   "voter": true,
-   "score": 78,
-   "label": "偏鹰派",
-   "latest": "2026-12-16"
-  },
-  {
-   "name": "杰斐逊",
-   "role": "副主席",
-   "voter": true,
-   "score": 63,
-   "label": "偏鹰派",
-   "latest": "2026-11-19"
-  },
-  {
-   "name": "卡什卡利",
-   "role": "地区联储主席",
-   "voter": true,
-   "score": 75,
-   "label": "偏鹰派",
-   "latest": "2026-11-19"
-  },
-  {
-   "name": "威廉姆斯",
-   "role": "纽约联储主席",
-   "voter": true,
-   "score": 81,
-   "label": "明显鹰派",
-   "latest": "2026-12-18"
-  },
-  {
-   "name": "沃什",
-   "role": "主席",
-   "voter": true,
-   "score": 78,
-   "label": "偏鹰派",
-   "latest": "2026-12-09"
-  },
-  {
-   "name": "库克",
-   "role": "理事",
-   "voter": true,
-   "score": 96,
-   "label": "明显鹰派",
-   "latest": "2026-12-11"
-  },
-  {
-   "name": "穆萨莱姆",
-   "role": "地区联储主席",
-   "voter": false,
-   "score": 84,
-   "label": "明显鹰派",
-   "latest": "2026-12-14"
-  },
-  {
-   "name": "柯林斯",
-   "role": "地区联储主席",
-   "voter": false,
-   "score": 87,
-   "label": "明显鹰派",
-   "latest": "2026-11-14"
-  },
-  {
-   "name": "维纳布尔",
-   "role": "地区联储主席",
-   "voter": false,
-   "score": null,
-   "label": "",
-   "latest": null
-  },
-  {
-   "name": "沃勒",
-   "role": "理事",
-   "voter": true,
-   "score": 95,
-   "label": "明显鹰派",
-   "latest": "2026-12-11"
-  },
-  {
-   "name": "古尔斯比",
-   "role": "地区联储主席",
-   "voter": false,
-   "score": 85,
-   "label": "明显鹰派",
-   "latest": "2026-12-17"
-  },
-  {
-   "name": "施密德",
-   "role": "地区联储主席",
-   "voter": false,
-   "score": 86,
-   "label": "明显鹰派",
-   "latest": "2026-11-16"
   },
   {
    "name": "洛根",
@@ -148,12 +92,68 @@
    "latest": "2026-11-13"
   },
   {
-   "name": "戴利",
+   "name": "施密德",
    "role": "地区联储主席",
    "voter": false,
-   "score": 65,
+   "score": 87,
+   "label": "明显鹰派",
+   "latest": "2026-11-16"
+  },
+  {
+   "name": "巴尔金",
+   "role": "地区联储主席",
+   "voter": false,
+   "score": 73,
+   "label": "偏鹰派",
+   "latest": "2026-12-11"
+  },
+  {
+   "name": "卡什卡利",
+   "role": "地区联储主席",
+   "voter": true,
+   "score": 75,
    "label": "偏鹰派",
    "latest": "2026-11-19"
+  },
+  {
+   "name": "库克",
+   "role": "理事",
+   "voter": true,
+   "score": 96,
+   "label": "明显鹰派",
+   "latest": "2026-12-11"
+  },
+  {
+   "name": "维纳布尔",
+   "role": "地区联储主席",
+   "voter": false,
+   "score": null,
+   "label": "",
+   "latest": null
+  },
+  {
+   "name": "古尔斯比",
+   "role": "地区联储主席",
+   "voter": false,
+   "score": 85,
+   "label": "明显鹰派",
+   "latest": "2026-12-17"
+  },
+  {
+   "name": "柯林斯",
+   "role": "地区联储主席",
+   "voter": false,
+   "score": 87,
+   "label": "明显鹰派",
+   "latest": "2026-11-14"
+  },
+  {
+   "name": "沃勒",
+   "role": "理事",
+   "voter": true,
+   "score": 95,
+   "label": "明显鹰派",
+   "latest": "2026-12-11"
   },
   {
    "name": "哈玛克",
@@ -164,35 +164,15 @@
    "latest": "2026-12-17"
   },
   {
-   "name": "巴尔金",
+   "name": "戴利",
    "role": "地区联储主席",
    "voter": false,
-   "score": 73,
+   "score": 65,
    "label": "偏鹰派",
-   "latest": "2026-12-11"
+   "latest": "2026-11-19"
   }
  ],
  "history": [
-  [
-   "2026-09-22",
-   73
-  ],
-  [
-   "2026-09-23",
-   73
-  ],
-  [
-   "2026-09-24",
-   76
-  ],
-  [
-   "2026-09-25",
-   75
-  ],
-  [
-   "2026-09-26",
-   75
-  ],
   [
    "2026-09-27",
    75
@@ -531,6 +511,26 @@
   ],
   [
    "2026-12-20",
+   81
+  ],
+  [
+   "2026-12-21",
+   81
+  ],
+  [
+   "2026-12-22",
+   81
+  ],
+  [
+   "2026-12-23",
+   81
+  ],
+  [
+   "2026-12-24",
+   81
+  ],
+  [
+   "2026-12-25",
    81
   ]
  ]
