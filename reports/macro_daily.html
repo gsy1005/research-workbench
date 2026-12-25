@@ -249,7 +249,8 @@ table.fw td.hl{font-weight:700;color:var(--red);}
 <div class="sec"><h2>数据异动</h2><span>自动扫描关键序列 · 日度+周度双视角 · |z|≥1.8 触发（z=相对自身近半年波动的偏离）· 每条标注数据日期</span></div>
 <div style="font-size:12px;color:#5a6b80;line-height:1.75;padding:5px 7px 9px;border-bottom:1px solid #e8eef6;">
   <b style="color:#1b3a5f;">怎么读：</b>BBB OAS＝BBB级企业债收益率－可比美债收益率（剔除期权影响），单位为bp，反映投资级企业的信用风险与融资溢价；BBB是投资级最低档，利差走阔通常表示市场要求更高风险补偿，并不是债券利好。<br>
-  “1日/5日变动”是最新值相对此前观测的变化；“偏离z”是这次变动相对该指标自身近130个观测波动程度的倍数，|z|≥1.8才提示异动，<b>不代表涨跌概率，也不等于危机信号</b>。红色“飙升”仅表示数值向上：对收益率、OAS、VIX通常意味着压力上升；对股指、价格则需结合指标含义解读。
+  “1日/5日变动”是最新值相对此前观测的变化；“偏离z”是这次变动相对该指标自身近130个观测波动程度的倍数，|z|≥1.8才提示异动，<b>不代表涨跌概率，也不等于危机信号</b>。红色“飙升”仅表示数值向上：对收益率、OAS、VIX通常意味着压力上升；对股指、价格则需结合指标含义解读。<br>
+<b>关口突破</b>：与波动z值独立，另盯整数关口穿越（美债10Y 5.00%、30Y 5.50%、10Y-2Y利差0、VIX 30、英伟达$150）——近5个观测内发生过穿越即提示，不属于“异动”也不重复刷屏。
 </div>
 <div class="secSum" id="sumX">⚙️ 异动扫描中…</div>
 <div id="anomBox"></div>
@@ -323,6 +324,35 @@ table.fw td.hl{font-weight:700;color:var(--red);}
   }
   function fmt(v,dec,unit){if(v==null||isNaN(v))return '—';var s=(v>0?'+':'')+v.toFixed(dec);return unit==='%'?s+'%':s+' '+unit;}
   function toBp(o){o.v*=100;if(o.d1!=null)o.d1*=100;if(o.d5!=null)o.d5*=100;if(o.d4!=null)o.d4*=100;o.unit='bp';o.dec=0;return o;}
+  /* 整数关口突破：近LOOKBACK个观测内发生过穿越即提示（跨过当日触发，不逐日重复） */
+  var LEVELS=[
+    ['DGS10','美债10Y','%',2,5.0,'above','5.00%'],
+    ['DGS30','美债30Y','%',2,5.5,'above','5.50%'],
+    ['T10Y2Y','10Y-2Y利差','%',2,0,'below','0（利差再倒挂）'],
+    ['VIXCLS','VIX','点',1,30,'above','30'],
+    ['Y_NVDA','英伟达','$',2,150,'above','$150']
+  ];
+  var LEVEL_LOOKBACK=5;
+  function scanLevels(){
+    var out=[];
+    LEVELS.forEach(function(L){
+      var a=ser(L[0]); if(a.length<2) return;
+      var last=a[a.length-1]; if(last[1]==null) return;
+      var v=last[1], lv=L[4], dir=L[5];
+      var beyond = dir==='above' ? v>=lv : v<=lv;
+      if(!beyond) return;
+      /* 向前找最近一次从另一侧穿越过来的点 */
+      var from=Math.max(0,a.length-1-LEVEL_LOOKBACK), cross=null;
+      for(var i=a.length-2;i>=from;i--){
+        if(a[i][1]==null) continue;
+        var was = dir==='above' ? a[i][1]<lv : a[i][1]>lv;
+        if(was){ cross=a[i]; break; }
+      }
+      if(!cross) return;
+      out.push({label:L[1],unit:L[2],dec:L[3],v:v,levelTxt:L[6],dir:dir,date:last[0],crossDate:cross[0]});
+    });
+    return out;
+  }
   function go(){
     var dl=[],wk=[],r,i;
     for(i=0;i<WATCH.length;i++){r=scanD(ser(WATCH[i][0]),WATCH[i][1],WATCH[i][2],WATCH[i][3]);if(r)dl.push(r);}
@@ -332,18 +362,28 @@ table.fw td.hl{font-weight:700;color:var(--red);}
     dl.sort(function(a,b){return b.az-a.az;}); dl=dl.slice(0,6);
     wk.sort(function(a,b){return b.az-a.az;}); wk=wk.slice(0,6);
     var sm=document.getElementById('sumX'),box=document.getElementById('anomBox');
-    if(!dl.length&&!wk){
+    var lv=scanLevels();
+    var lvHtml='';
+    if(lv.length){
+      lvHtml='<div style="background:#fdf2f0;border:1px solid #e8c4be;border-left:4px solid #d63a2b;border-radius:6px;padding:9px 14px;margin:0 0 10px;font-size:12.5px;line-height:1.9;">'+
+        '<b style="color:#a62b23;">⚠ 整数关口突破</b>：'+lv.map(function(o){
+          return '<b>'+o.label+'</b> '+(o.dir==='above'?'上破':'跌破')+' <b>'+o.levelTxt+'</b> 关口，最新 '+o.v.toFixed(o.dec)+(o.unit==='%'?'%':' '+o.unit)+'（'+o.date.slice(5)+'；'+o.crossDate.slice(5)+' 穿越）';
+        }).join('；')+'。</div>';
+    }
+    if(!dl.length&&!wk.length&&!lv.length){
       if(sm) sm.innerHTML='<b>扫描结果</b>：日度+周度双视角下，关键序列<b>暂无显著异动</b>（|z|≥1.8 才列出）。';
       if(box) box.innerHTML='';
       return;
     }
     var parts=[];
+    if(lv.length) parts.push('关口突破 <b>'+lv.length+'</b> 项');
     if(dl.length) parts.push('日度 <b>'+dl.length+'</b> 项');
     if(wk.length) parts.push('周度 <b>'+wk.length+'</b> 项');
     if(sm) sm.innerHTML='<b>扫描结果</b>：'+parts.join('、')+'——'+
-      dl.concat(wk).slice(0,6).map(function(o){
+      lv.map(function(o){return '<b>'+o.label+'</b> <span style="color:#a62b23">'+(o.dir==='above'?'上破':'跌破')+' '+o.levelTxt+'</span>';})
+      .concat(dl.concat(wk).slice(0,6).map(function(o){
         return '<b>'+o.label+'</b> '+(o.up?'<span style="color:#c0392b">飙升</span>':'<span style="color:#2471a3">骤降</span>')+'（z='+o.az.toFixed(1)+'）';
-      }).join('、')+'。';
+      })).join('、')+'。';
     var h='';
     if(dl.length){
       h+='<div style="font-size:12.5px;font-weight:700;color:#1b3a5f;margin:8px 0 4px;letter-spacing:1px;">日度视角<span style="font-weight:400;color:#8a97ab"> · 1日/5日变动 z</span></div>';
@@ -375,7 +415,7 @@ table.fw td.hl{font-weight:700;color:var(--red);}
       });
       h+='</table>';
     }
-    if(box) box.innerHTML=h;
+    if(box) box.innerHTML=lvHtml+h;
   }
   if(document.readyState==='complete'||document.readyState==='interactive') setTimeout(go,300);
   else document.addEventListener('DOMContentLoaded',function(){setTimeout(go,300);});
