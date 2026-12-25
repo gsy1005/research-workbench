@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-25 03:20 BJT",
+ "asof": "2026-12-25 11:26 BJT",
  "cats": [
   [
    "rates",
@@ -58,12 +58,6 @@
    "cat": "liq",
    "title": "SOFR-IORB利差",
    "sub": "货币市场压力温度计"
-  },
-  {
-   "file": "sofr_seasonal.png",
-   "cat": "liq",
-   "title": "SOFR年末季节性",
-   "sub": "SOFR-IORB利差12月逐日多年对比"
   },
   {
    "file": "rrp_reserves.png",
