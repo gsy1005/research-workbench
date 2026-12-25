@@ -28,52 +28,12 @@
    "latest": "2026-12-09"
   },
   {
-   "name": "杰斐逊",
-   "role": "副主席",
-   "voter": true,
-   "score": 63,
-   "label": "偏鹰派",
-   "latest": "2026-11-19"
-  },
-  {
-   "name": "鲍曼",
-   "role": "理事",
-   "voter": true,
-   "score": 78,
-   "label": "偏鹰派",
-   "latest": "2026-12-16"
-  },
-  {
-   "name": "穆萨莱姆",
-   "role": "地区联储主席",
-   "voter": false,
-   "score": 84,
-   "label": "明显鹰派",
-   "latest": "2026-12-14"
-  },
-  {
-   "name": "威廉姆斯",
-   "role": "纽约联储主席",
-   "voter": true,
-   "score": 82,
-   "label": "明显鹰派",
-   "latest": "2026-12-18"
-  },
-  {
    "name": "鲍威尔",
    "role": "理事",
    "voter": true,
    "score": null,
    "label": "",
    "latest": null
-  },
-  {
-   "name": "巴尔",
-   "role": "理事",
-   "voter": true,
-   "score": 80,
-   "label": "偏鹰派",
-   "latest": "2026-11-19"
   },
   {
    "name": "保尔森",
@@ -84,68 +44,12 @@
    "latest": "2026-11-20"
   },
   {
-   "name": "洛根",
-   "role": "地区联储主席",
-   "voter": true,
-   "score": 79,
-   "label": "偏鹰派",
-   "latest": "2026-11-13"
-  },
-  {
-   "name": "施密德",
-   "role": "地区联储主席",
-   "voter": false,
-   "score": 87,
-   "label": "明显鹰派",
-   "latest": "2026-11-16"
-  },
-  {
-   "name": "巴尔金",
-   "role": "地区联储主席",
-   "voter": false,
-   "score": 73,
-   "label": "偏鹰派",
-   "latest": "2026-12-11"
-  },
-  {
-   "name": "卡什卡利",
-   "role": "地区联储主席",
-   "voter": true,
-   "score": 75,
-   "label": "偏鹰派",
-   "latest": "2026-11-19"
-  },
-  {
    "name": "库克",
    "role": "理事",
    "voter": true,
    "score": 96,
    "label": "明显鹰派",
    "latest": "2026-12-11"
-  },
-  {
-   "name": "维纳布尔",
-   "role": "地区联储主席",
-   "voter": false,
-   "score": null,
-   "label": "",
-   "latest": null
-  },
-  {
-   "name": "古尔斯比",
-   "role": "地区联储主席",
-   "voter": false,
-   "score": 85,
-   "label": "明显鹰派",
-   "latest": "2026-12-17"
-  },
-  {
-   "name": "柯林斯",
-   "role": "地区联储主席",
-   "voter": false,
-   "score": 87,
-   "label": "明显鹰派",
-   "latest": "2026-11-14"
   },
   {
    "name": "沃勒",
@@ -156,12 +60,36 @@
    "latest": "2026-12-11"
   },
   {
-   "name": "哈玛克",
-   "role": "地区联储主席",
+   "name": "巴尔",
+   "role": "理事",
    "voter": true,
-   "score": 90,
-   "label": "明显鹰派",
-   "latest": "2026-12-17"
+   "score": 80,
+   "label": "偏鹰派",
+   "latest": "2026-11-19"
+  },
+  {
+   "name": "巴尔金",
+   "role": "地区联储主席",
+   "voter": false,
+   "score": 73,
+   "label": "偏鹰派",
+   "latest": "2026-12-11"
+  },
+  {
+   "name": "鲍曼",
+   "role": "理事",
+   "voter": true,
+   "score": 78,
+   "label": "偏鹰派",
+   "latest": "2026-12-16"
+  },
+  {
+   "name": "维纳布尔",
+   "role": "地区联储主席",
+   "voter": false,
+   "score": null,
+   "label": "",
+   "latest": null
   },
   {
    "name": "戴利",
@@ -170,6 +98,78 @@
    "score": 65,
    "label": "偏鹰派",
    "latest": "2026-11-19"
+  },
+  {
+   "name": "柯林斯",
+   "role": "地区联储主席",
+   "voter": false,
+   "score": 87,
+   "label": "明显鹰派",
+   "latest": "2026-11-14"
+  },
+  {
+   "name": "穆萨莱姆",
+   "role": "地区联储主席",
+   "voter": false,
+   "score": 84,
+   "label": "明显鹰派",
+   "latest": "2026-12-14"
+  },
+  {
+   "name": "杰斐逊",
+   "role": "副主席",
+   "voter": true,
+   "score": 63,
+   "label": "偏鹰派",
+   "latest": "2026-11-19"
+  },
+  {
+   "name": "卡什卡利",
+   "role": "地区联储主席",
+   "voter": true,
+   "score": 75,
+   "label": "偏鹰派",
+   "latest": "2026-11-19"
+  },
+  {
+   "name": "洛根",
+   "role": "地区联储主席",
+   "voter": true,
+   "score": 79,
+   "label": "偏鹰派",
+   "latest": "2026-11-13"
+  },
+  {
+   "name": "古尔斯比",
+   "role": "地区联储主席",
+   "voter": false,
+   "score": 85,
+   "label": "明显鹰派",
+   "latest": "2026-12-17"
+  },
+  {
+   "name": "哈玛克",
+   "role": "地区联储主席",
+   "voter": true,
+   "score": 90,
+   "label": "明显鹰派",
+   "latest": "2026-12-17"
+  },
+  {
+   "name": "威廉姆斯",
+   "role": "纽约联储主席",
+   "voter": true,
+   "score": 82,
+   "label": "明显鹰派",
+   "latest": "2026-12-18"
+  },
+  {
+   "name": "施密德",
+   "role": "地区联储主席",
+   "voter": false,
+   "score": 87,
+   "label": "明显鹰派",
+   "latest": "2026-11-16"
   }
  ],
  "history": [
