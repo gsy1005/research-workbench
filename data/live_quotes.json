@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-26 00:52 BJT",
+ "asof": "2026-12-26 23:58 BJT",
  "src": "L2·Yahoo Finance 服务端快照(每2小时)",
  "quotes": {
   "VIXCLS": {
@@ -76,10 +76,10 @@
   },
   "Y_EURUSD": {
    "sym": "EURUSD=X",
-   "price": 1.0716,
-   "chg": 0.0035,
-   "chg_pct": 0.328,
-   "time": "2026-12-25 07:49 UTC",
+   "price": 1.0704,
+   "chg": 0.0023,
+   "chg_pct": 0.215,
+   "time": "2026-12-25 22:29 UTC",
    "currency": "USD"
   },
   "Y_DXY": {
@@ -108,10 +108,10 @@
   },
   "Y_BTC": {
    "sym": "BTC-USD",
-   "price": 49419.31,
-   "chg": 4434.99,
-   "chg_pct": 9.859,
-   "time": "2026-12-25 16:53 UTC",
+   "price": 49342.56,
+   "chg": 1359.04,
+   "chg_pct": 2.832,
+   "time": "2026-12-26 15:58 UTC",
    "currency": "USD"
   }
  }
