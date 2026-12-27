@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-27 22:51 BJT",
+ "asof": "2026-12-28 00:34 BJT",
  "src": "L2·Yahoo Finance 服务端快照(每2小时)",
  "quotes": {
   "VIXCLS": {
@@ -108,10 +108,10 @@
   },
   "Y_BTC": {
    "sym": "BTC-USD",
-   "price": 49893.67,
-   "chg": 2894.885,
-   "chg_pct": 6.159,
-   "time": "2026-12-27 14:51 UTC",
+   "price": 49853.67,
+   "chg": 2854.885,
+   "chg_pct": 6.074,
+   "time": "2026-12-27 16:34 UTC",
    "currency": "USD"
   }
  }
