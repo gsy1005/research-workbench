@@ -1,6 +1,6 @@
 {
  "source": "Polymarket Gamma/CLOB API（GitHub Actions每日更新）",
- "fetched_at": "2026-12-28T20:14:15.690753Z",
+ "fetched_at": "2026-12-28T22:57:56.561643Z",
  "markets": [
   {
    "question": "Will Colette Kress be the next CEO of NVIDIA?",
@@ -2541,14 +2541,14 @@
    "outcomes": [
     {
      "name": "Yes",
-     "price": 0.982
+     "price": 0.98
     },
     {
      "name": "No",
-     "price": 0.018
+     "price": 0.02
     }
    ],
-   "vol24": 184,
+   "vol24": 208,
    "end": "2026-12-31",
    "slug": "nvidias-market-cap-end-of-2026",
    "history": [
@@ -3098,7 +3098,7 @@
     ],
     [
      "2026-12-28",
-     0.982
+     0.98
     ]
    ]
   },
@@ -3107,14 +3107,14 @@
    "outcomes": [
     {
      "name": "Yes",
-     "price": 0.0125
+     "price": 0.0115
     },
     {
      "name": "No",
-     "price": 0.9875
+     "price": 0.9885
     }
    ],
-   "vol24": 603,
+   "vol24": 611,
    "end": "2026-12-31",
    "slug": "nvidias-market-cap-end-of-2026",
    "history": [
@@ -3656,7 +3656,7 @@
     ],
     [
      "2026-12-28",
-     0.0125
+     0.0115
     ]
    ]
   },
@@ -3665,14 +3665,14 @@
    "outcomes": [
     {
      "name": "Yes",
-     "price": 0.0035
+     "price": 0.003
     },
     {
      "name": "No",
-     "price": 0.9965
+     "price": 0.997
     }
    ],
-   "vol24": 418,
+   "vol24": 404,
    "end": "2026-12-31",
    "slug": "nvidias-market-cap-end-of-2026",
    "history": [
@@ -4198,7 +4198,7 @@
     ],
     [
      "2026-12-28",
-     0.0035
+     0.003
     ]
    ]
   },
@@ -4214,7 +4214,7 @@
      "price": 0.9995
     }
    ],
-   "vol24": 603,
+   "vol24": 611,
    "end": "2026-12-31",
    "slug": "nvidias-market-cap-end-of-2026",
    "history": [
@@ -4780,7 +4780,7 @@
      "price": 0.9995
     }
    ],
-   "vol24": 603,
+   "vol24": 611,
    "end": "2026-12-31",
    "slug": "nvidias-market-cap-end-of-2026",
    "history": [
@@ -5322,7 +5322,7 @@
      "price": 0.9995
     }
    ],
-   "vol24": 603,
+   "vol24": 611,
    "end": "2026-12-31",
    "slug": "nvidias-market-cap-end-of-2026",
    "history": [
@@ -5884,7 +5884,7 @@
      "price": 0.9995
     }
    ],
-   "vol24": 603,
+   "vol24": 611,
    "end": "2026-12-31",
    "slug": "nvidias-market-cap-end-of-2026",
    "history": [
@@ -9258,7 +9258,7 @@
      "price": 1.0
     }
    ],
-   "vol24": 20199,
+   "vol24": 22727,
    "end": "2026-07-01",
    "slug": "us-iran-final-nuclear-deal-by-20260621201254412",
    "history": [
@@ -9280,7 +9280,7 @@
      "price": 1.0
     }
    ],
-   "vol24": 71952,
+   "vol24": 82638,
    "end": "2026-07-25",
    "slug": "us-announces-end-of-iranian-blockade-byptptpt-20260713152715080",
    "history": [
@@ -9295,20 +9295,20 @@
    "outcomes": [
     {
      "name": "Yes",
-     "price": 0.003
+     "price": 0.0025
     },
     {
      "name": "No",
-     "price": 0.997
+     "price": 0.9975
     }
    ],
-   "vol24": 423725,
+   "vol24": 414175,
    "end": "2027-01-01",
    "slug": "will-the-us-invade-iran-before-2027",
    "history": [
     [
      "2026-12-28",
-     0.003
+     0.0025
     ]
    ]
   },
@@ -10592,7 +10592,7 @@
      "price": 0.9955
     }
    ],
-   "vol24": 241638,
+   "vol24": 192276,
    "end": "2027-01-28",
    "slug": "fed-decision-in-january-20260729233815502",
    "history": [
@@ -11158,7 +11158,7 @@
      "price": 1.0
     }
    ],
-   "vol24": 7147,
+   "vol24": 7806,
    "end": "2026-12-13",
    "slug": "government-shutdown-by",
    "history": [
@@ -11873,28 +11873,24 @@
    ]
   },
   {
-   "question": "Another NVIDIA board member announced resignation or removal by November 30, 2026?",
+   "question": "Will NVIDIA close above its Jensen-return close by December 31, 2026?",
    "outcomes": [
     {
      "name": "Yes",
-     "price": 0.0
+     "price": 0.024
     },
     {
      "name": "No",
-     "price": 1.0
+     "price": 0.976
     }
    ],
-   "vol24": 9387,
-   "end": "2026-12-01",
-   "slug": "another-nvidia-board-member-announced-resignation-or-removal-byptptpt",
+   "vol24": 167,
+   "end": "2027-01-01",
+   "slug": "nvidia-above-jensen-return-close-by",
    "history": [
     [
-     "2026-12-27",
-     0.0
-    ],
-    [
      "2026-12-28",
-     0.0
+     0.024
     ]
    ]
   },
@@ -11910,7 +11906,7 @@
      "price": 1.0
     }
    ],
-   "vol24": 81836,
+   "vol24": 82483,
    "end": "2027-01-01",
    "slug": "how-many-jensen-huang-affairs-will-be-reported-by-december-31",
    "history": [
@@ -11932,7 +11928,7 @@
      "price": 0.915
     }
    ],
-   "vol24": 3257,
+   "vol24": 3496,
    "end": "2028-01-31",
    "slug": "which-ai-companies-default-before-2028",
    "history": [

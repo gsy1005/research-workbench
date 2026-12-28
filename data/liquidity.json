@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-28 20:15",
- "asof": "2026-12-28",
+ "updated": "2026-12-28 22:58",
+ "asof": "2026-12-29",
  "regime": {
   "stage": 2,
   "onrrp_bn": 0.85,
   "desc": "ON RRP近枯竭→银行准备金边际定价, TGCR/SOFR对供给冲击更敏感(缩表阶段2)"
  },
  "stress": {
-  "value": 56.3,
+  "value": 56.0,
   "n_comp": 9,
   "components": [
    {
@@ -38,22 +38,22 @@
    {
     "id": "MOVE_X",
     "name": "MOVE(债市波动)",
-    "pct": 37.3
+    "pct": 43.5
    },
    {
     "id": "NETLIQ",
     "name": "净流动性63日Δ(逆)",
-    "pct": 23.0
+    "pct": 30.6
    },
    {
     "id": "DTWEXBGS",
     "name": "美元指数63日Δ",
-    "pct": 95.8
+    "pct": 92.0
    },
    {
     "id": "DFII10",
     "name": "10Y实际利率63日Δ",
-    "pct": 70.2
+    "pct": 57.9
    }
   ]
  },
@@ -62,15 +62,15 @@
    {
     "id": "DTWEXBGS",
     "name": "美元指数",
-    "z": 2.19,
-    "chg63": 6.531,
-    "triggered": true
+    "z": 1.73,
+    "chg63": 5.258,
+    "triggered": false
    },
    {
     "id": "DFII10",
     "name": "10Y实际利率",
-    "z": 0.62,
-    "chg63": 0.24,
+    "z": 0.2,
+    "chg63": 0.11,
     "triggered": false
    },
    {
@@ -90,8 +90,8 @@
    {
     "id": "MOVE_X",
     "name": "MOVE",
-    "z": -0.58,
-    "chg63": -12.72,
+    "z": -0.7,
+    "chg63": -14.907,
     "triggered": false
    }
   ],
@@ -119,7 +119,7 @@
    }
   ]
  },
- "buy_signal": true,
+ "buy_signal": false,
  "funding_alert": false,
  "cards": [
   {
@@ -175,31 +175,31 @@
   {
    "id": "reserves",
    "name": "银行准备金",
-   "val": 3.0,
+   "val": 2.95,
    "unit": "万亿$",
-   "date": "2026-12-16",
-   "chg": 0.0,
-   "pct": 31.7,
+   "date": "2026-12-23",
+   "chg": -0.05,
+   "pct": 26.6,
    "key": "WRESBAL"
   },
   {
    "id": "tga",
    "name": "财政部TGA",
-   "val": 849.68,
+   "val": 900.37,
    "unit": "十亿$",
-   "date": "2026-12-16",
-   "chg": -17.84,
-   "pct": 73.8,
+   "date": "2026-12-23",
+   "chg": 50.7,
+   "pct": 78.4,
    "key": "WTREGEN"
   },
   {
    "id": "netliq",
    "name": "净流动性(总资产-TGA-RRP)",
-   "val": 5.9,
+   "val": 5.86,
    "unit": "万亿$",
    "date": "2026-12-28",
    "chg": 0.0,
-   "pct": 45.6,
+   "pct": 41.6,
    "key": "NETLIQ"
   },
   {
@@ -225,11 +225,11 @@
   {
    "id": "move",
    "name": "MOVE美债波动率(债市)",
-   "val": 82.73,
+   "val": 89.67,
    "unit": "点",
-   "date": "2026-12-24",
-   "chg": -2.32,
-   "pct": 37.3,
+   "date": "2026-12-28",
+   "chg": 6.94,
+   "pct": 43.5,
    "key": "MOVE_X"
   },
   {
@@ -245,21 +245,21 @@
   {
    "id": "real10y",
    "name": "10Y实际利率",
-   "val": 2.86,
+   "val": 2.87,
    "unit": "%",
-   "date": "2026-12-22",
-   "chg": -0.01,
-   "pct": 98.7,
+   "date": "2026-12-24",
+   "chg": 0.01,
+   "pct": 98.8,
    "key": "DFII10"
   },
   {
    "id": "dxy",
    "name": "广义美元指数",
-   "val": 125.88,
+   "val": 125.37,
    "unit": "点",
-   "date": "2026-12-18",
-   "chg": 0.1,
-   "pct": 93.4,
+   "date": "2026-12-24",
+   "chg": -0.33,
+   "pct": 92.6,
    "key": "DTWEXBGS"
   },
   {
