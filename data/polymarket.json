@@ -1,6 +1,6 @@
 {
  "source": "Polymarket Gamma/CLOB API（GitHub Actions每日更新）",
- "fetched_at": "2026-12-30T07:49:34.575620Z",
+ "fetched_at": "2026-12-30T17:12:09.898192Z",
  "markets": [
   {
    "question": "Will Colette Kress be the next CEO of NVIDIA?",
@@ -425,20 +425,20 @@
    "outcomes": [
     {
      "name": "Yes",
-     "price": 0.9895
+     "price": 0.9945
     },
     {
      "name": "No",
-     "price": 0.0105
+     "price": 0.0055
     }
    ],
-   "vol24": 205,
+   "vol24": 1461,
    "end": "2026-12-31",
    "slug": "nvidias-market-cap-end-of-2026",
    "history": [
     [
      "2026-12-30",
-     0.9895
+     0.9945
     ]
    ]
   },
@@ -447,20 +447,20 @@
    "outcomes": [
     {
      "name": "Yes",
-     "price": 0.008
+     "price": 0.0035
     },
     {
      "name": "No",
-     "price": 0.992
+     "price": 0.9965
     }
    ],
-   "vol24": 52,
+   "vol24": 452,
    "end": "2026-12-31",
    "slug": "nvidias-market-cap-end-of-2026",
    "history": [
     [
      "2026-12-30",
-     0.008
+     0.0035
     ]
    ]
   },
@@ -476,7 +476,7 @@
      "price": 0.9995
     }
    ],
-   "vol24": 1661,
+   "vol24": 1506,
    "end": "2026-12-31",
    "slug": "nvidias-market-cap-end-of-2026",
    "history": [
@@ -498,7 +498,7 @@
      "price": 0.9995
     }
    ],
-   "vol24": 1918,
+   "vol24": 3419,
    "end": "2026-12-31",
    "slug": "nvidias-market-cap-end-of-2026",
    "history": [
@@ -520,7 +520,7 @@
      "price": 0.9995
     }
    ],
-   "vol24": 1918,
+   "vol24": 3419,
    "end": "2026-12-31",
    "slug": "nvidias-market-cap-end-of-2026",
    "history": [
@@ -542,7 +542,7 @@
      "price": 0.9995
     }
    ],
-   "vol24": 1918,
+   "vol24": 3419,
    "end": "2026-12-31",
    "slug": "nvidias-market-cap-end-of-2026",
    "history": [
@@ -564,7 +564,7 @@
      "price": 0.9995
     }
    ],
-   "vol24": 1918,
+   "vol24": 3419,
    "end": "2026-12-31",
    "slug": "nvidias-market-cap-end-of-2026",
    "history": [
@@ -674,57 +674,13 @@
      "price": 1.0
     }
    ],
-   "vol24": 53426,
+   "vol24": 15620,
    "end": "2026-07-01",
    "slug": "us-iran-final-nuclear-deal-by-20260621201254412",
    "history": [
     [
      "2026-12-30",
      0.0
-    ]
-   ]
-  },
-  {
-   "question": "Will 4+ ships transit the Strait of Hormuz on any day week of December 28?",
-   "outcomes": [
-    {
-     "name": "Yes",
-     "price": 0.705
-    },
-    {
-     "name": "No",
-     "price": 0.295
-    }
-   ],
-   "vol24": 1443,
-   "end": "2027-01-04",
-   "slug": "peak-daily-ship-traffic-through-the-strait-of-hormuz-week-of-december-28",
-   "history": [
-    [
-     "2026-12-30",
-     0.705
-    ]
-   ]
-  },
-  {
-   "question": "Will the U.S. invade Iran before 2027?",
-   "outcomes": [
-    {
-     "name": "Yes",
-     "price": 0.0025
-    },
-    {
-     "name": "No",
-     "price": 0.9975
-    }
-   ],
-   "vol24": 406204,
-   "end": "2027-01-01",
-   "slug": "will-the-us-invade-iran-before-2027",
-   "history": [
-    [
-     "2026-12-30",
-     0.0025
     ]
    ]
   },
@@ -740,13 +696,35 @@
      "price": 0.9975
     }
    ],
-   "vol24": 3282,
+   "vol24": 84935,
    "end": "2027-01-01",
    "slug": "strait-of-hormuz-traffic-returns-to-normal-by-december-31",
    "history": [
     [
      "2026-12-30",
      0.0025
+    ]
+   ]
+  },
+  {
+   "question": "Israel x Iran ceasefire continues through January 31, 2027?",
+   "outcomes": [
+    {
+     "name": "Yes",
+     "price": 0.71
+    },
+    {
+     "name": "No",
+     "price": 0.29
+    }
+   ],
+   "vol24": 55013,
+   "end": "2027-02-01",
+   "slug": "israel-x-iran-ceasefire-continues-throughptptpt-20261126",
+   "history": [
+    [
+     "2026-12-30",
+     0.71
     ]
    ]
   },
@@ -799,20 +777,20 @@
    "outcomes": [
     {
      "name": "Yes",
-     "price": 0.0095
+     "price": 0.01
     },
     {
      "name": "No",
-     "price": 0.9905
+     "price": 0.99
     }
    ],
-   "vol24": 2487,
+   "vol24": 3895,
    "end": "2027-01-31",
    "slug": "us-recession-by-end-of-2026",
    "history": [
     [
      "2026-12-30",
-     0.0095
+     0.01
     ]
    ]
   },
@@ -821,20 +799,20 @@
    "outcomes": [
     {
      "name": "Yes",
-     "price": 0.0045
+     "price": 0.0035
     },
     {
      "name": "No",
-     "price": 0.9955
+     "price": 0.9965
     }
    ],
-   "vol24": 79427,
+   "vol24": 258828,
    "end": "2027-01-28",
    "slug": "fed-decision-in-january-20260729233815502",
    "history": [
     [
      "2026-12-30",
-     0.0045
+     0.0035
     ]
    ]
   },
@@ -850,7 +828,7 @@
      "price": 1.0
     }
    ],
-   "vol24": 291,
+   "vol24": 143,
    "end": "2026-12-13",
    "slug": "government-shutdown-by",
    "history": [
@@ -865,20 +843,20 @@
    "outcomes": [
     {
      "name": "Yes",
-     "price": 0.006
+     "price": 0.0145
     },
     {
      "name": "No",
-     "price": 0.994
+     "price": 0.9855
     }
    ],
-   "vol24": 83,
+   "vol24": 151,
    "end": "2027-01-02",
    "slug": "trump-approval-rating-on-january-1",
    "history": [
     [
      "2026-12-30",
-     0.006
+     0.0145
     ]
    ]
   },
@@ -960,7 +938,7 @@
      "price": 1.0
     }
    ],
-   "vol24": 9073,
+   "vol24": 3911,
    "end": "2026-12-01",
    "slug": "another-nvidia-board-member-announced-resignation-or-removal-byptptpt",
    "history": [
@@ -971,24 +949,24 @@
    ]
   },
   {
-   "question": "Will 3 Jensen Huang affairs be reported by December 31?",
+   "question": "Jensen Huang announced resignation or removal again by December 31, 2026?",
    "outcomes": [
     {
      "name": "Yes",
-     "price": 0.0
+     "price": 0.0025
     },
     {
      "name": "No",
-     "price": 1.0
+     "price": 0.9975
     }
    ],
-   "vol24": 94872,
+   "vol24": 49569,
    "end": "2027-01-01",
-   "slug": "how-many-jensen-huang-affairs-will-be-reported-by-december-31",
+   "slug": "jensen-huang-out-as-nvidia-ceo-again-byptptpt",
    "history": [
     [
      "2026-12-30",
-     0.0
+     0.0025
     ]
    ]
   },
@@ -1004,7 +982,7 @@
      "price": 0.915
     }
    ],
-   "vol24": 84,
+   "vol24": 4679,
    "end": "2028-01-31",
    "slug": "which-ai-companies-default-before-2028",
    "history": [

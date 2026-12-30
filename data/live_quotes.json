@@ -1,29 +1,77 @@
 {
- "asof": "2026-12-30 10:35 BJT",
+ "asof": "2026-12-31 01:20 BJT",
  "src": "L2·Yahoo Finance 服务端快照(每2小时)",
  "quotes": {
   "VIXCLS": {
    "sym": "^VIX",
-   "price": 15.55,
-   "chg": -0.13,
-   "chg_pct": -0.829,
-   "time": "2026-12-29 21:15 UTC",
+   "price": 16.41,
+   "chg": 1.59,
+   "chg_pct": 10.729,
+   "time": "2026-12-30 17:05 UTC",
    "currency": "USD"
   },
   "Y_GSPC": {
    "sym": "^GSPC",
-   "price": 7393.4,
-   "chg": 44.24,
-   "chg_pct": 0.602,
-   "time": "2026-12-29 21:36 UTC",
+   "price": 7348.14,
+   "chg": 30.07,
+   "chg_pct": 0.411,
+   "time": "2026-12-30 17:20 UTC",
    "currency": "USD"
   },
   "Y_IXIC": {
    "sym": "^IXIC",
-   "price": 24936.332,
-   "chg": -80.948,
-   "chg_pct": -0.324,
-   "time": "2026-12-29 22:15 UTC",
+   "price": 24771.828,
+   "chg": 25.848,
+   "chg_pct": 0.104,
+   "time": "2026-12-30 17:20 UTC",
+   "currency": "USD"
+  },
+  "Y_USDJPY": {
+   "sym": "JPY=X",
+   "price": 162.413,
+   "chg": 0.604,
+   "chg_pct": 0.373,
+   "time": "2026-12-30 17:22 UTC",
+   "currency": "JPY"
+  },
+  "Y_EURUSD": {
+   "sym": "EURUSD=X",
+   "price": 1.0601,
+   "chg": -0.0074,
+   "chg_pct": -0.693,
+   "time": "2026-12-30 17:21 UTC",
+   "currency": "USD"
+  },
+  "Y_DXY": {
+   "sym": "DX-Y.NYB",
+   "price": 106.998,
+   "chg": 0.628,
+   "chg_pct": 0.59,
+   "time": "2026-12-30 17:12 UTC",
+   "currency": "USD"
+  },
+  "Y_TNX": {
+   "sym": "^TNX",
+   "price": 5.054,
+   "chg": 0.026,
+   "chg_pct": 0.517,
+   "time": "2026-12-30 17:07 UTC",
+   "currency": "USD"
+  },
+  "Y_TYX": {
+   "sym": "^TYX",
+   "price": 5.465,
+   "chg": 0.039,
+   "chg_pct": 0.719,
+   "time": "2026-12-30 17:07 UTC",
+   "currency": "USD"
+  },
+  "Y_BTC": {
+   "sym": "BTC-USD",
+   "price": 48598.06,
+   "chg": -699.585,
+   "chg_pct": -1.419,
+   "time": "2026-12-30 17:22 UTC",
    "currency": "USD"
   },
   "Y_GOLD": {
@@ -64,54 +112,6 @@
    "chg": 0.044,
    "chg_pct": 0.813,
    "time": "2026-12-30 02:25 UTC",
-   "currency": "USD"
-  },
-  "Y_USDJPY": {
-   "sym": "JPY=X",
-   "price": 162.74,
-   "chg": 0.931,
-   "chg_pct": 0.575,
-   "time": "2026-12-30 02:35 UTC",
-   "currency": "JPY"
-  },
-  "Y_EURUSD": {
-   "sym": "EURUSD=X",
-   "price": 1.0632,
-   "chg": -0.0043,
-   "chg_pct": -0.403,
-   "time": "2026-12-30 02:34 UTC",
-   "currency": "USD"
-  },
-  "Y_DXY": {
-   "sym": "DX-Y.NYB",
-   "price": 106.774,
-   "chg": 0.404,
-   "chg_pct": 0.38,
-   "time": "2026-12-30 02:25 UTC",
-   "currency": "USD"
-  },
-  "Y_TNX": {
-   "sym": "^TNX",
-   "price": 5.064,
-   "chg": 0.053,
-   "chg_pct": 1.058,
-   "time": "2026-12-29 19:59 UTC",
-   "currency": "USD"
-  },
-  "Y_TYX": {
-   "sym": "^TYX",
-   "price": 5.46,
-   "chg": 0.05,
-   "chg_pct": 0.924,
-   "time": "2026-12-29 19:59 UTC",
-   "currency": "USD"
-  },
-  "Y_BTC": {
-   "sym": "BTC-USD",
-   "price": 47920.0,
-   "chg": -1377.645,
-   "chg_pct": -2.795,
-   "time": "2026-12-30 02:35 UTC",
    "currency": "USD"
   }
  }
