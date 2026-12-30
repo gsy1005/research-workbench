@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-30 17:13",
+ "updated": "2026-12-30 19:54",
  "asof": "2026-12-30",
  "regime": {
   "stage": 2,
-  "onrrp_bn": 0.725,
+  "onrrp_bn": 0.6,
   "desc": "ON RRP近枯竭→银行准备金边际定价, TGCR/SOFR对供给冲击更敏感(缩表阶段2)"
  },
  "stress": {
-  "value": 56.6,
+  "value": 56.4,
   "n_comp": 9,
   "components": [
    {
@@ -38,12 +38,12 @@
    {
     "id": "MOVE_X",
     "name": "MOVE(债市波动)",
-    "pct": 42.8
+    "pct": 43.6
    },
    {
     "id": "NETLIQ",
     "name": "净流动性63日Δ(逆)",
-    "pct": 30.5
+    "pct": 28.5
    },
    {
     "id": "DTWEXBGS",
@@ -90,8 +90,8 @@
    {
     "id": "MOVE_X",
     "name": "MOVE",
-    "z": -0.26,
-    "chg63": -6.86,
+    "z": -0.54,
+    "chg63": -12.149,
     "triggered": false
    }
   ],
@@ -165,11 +165,11 @@
   {
    "id": "onrrp",
    "name": "ON RRP余额",
-   "val": 0.72,
+   "val": 0.6,
    "unit": "十亿$",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "chg": -0.12,
-   "pct": 19.2,
+   "pct": 17.5,
    "key": "RRPONTSYD"
   },
   {
@@ -197,7 +197,7 @@
    "name": "净流动性(总资产-TGA-RRP)",
    "val": 5.86,
    "unit": "万亿$",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "chg": 0.0,
    "pct": 41.6,
    "key": "NETLIQ"
@@ -225,11 +225,11 @@
   {
    "id": "move",
    "name": "MOVE美债波动率(债市)",
-   "val": 89.14,
+   "val": 89.67,
    "unit": "点",
-   "date": "2026-12-29",
-   "chg": 0.45,
-   "pct": 42.8,
+   "date": "2026-12-30",
+   "chg": 0.53,
+   "pct": 43.6,
    "key": "MOVE_X"
   },
   {
