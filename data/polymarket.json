@@ -1,6 +1,6 @@
 {
  "source": "Polymarket Gamma/CLOB API（GitHub Actions每日更新）",
- "fetched_at": "2026-12-30T03:43:20.132274Z",
+ "fetched_at": "2026-12-30T07:49:34.575620Z",
  "markets": [
   {
    "question": "Will Colette Kress be the next CEO of NVIDIA?",
@@ -425,20 +425,20 @@
    "outcomes": [
     {
      "name": "Yes",
-     "price": 0.9865
+     "price": 0.9895
     },
     {
      "name": "No",
-     "price": 0.0135
+     "price": 0.0105
     }
    ],
-   "vol24": 204,
+   "vol24": 205,
    "end": "2026-12-31",
    "slug": "nvidias-market-cap-end-of-2026",
    "history": [
     [
      "2026-12-30",
-     0.9865
+     0.9895
     ]
    ]
   },
@@ -498,7 +498,7 @@
      "price": 0.9995
     }
    ],
-   "vol24": 1917,
+   "vol24": 1918,
    "end": "2026-12-31",
    "slug": "nvidias-market-cap-end-of-2026",
    "history": [
@@ -520,7 +520,7 @@
      "price": 0.9995
     }
    ],
-   "vol24": 1917,
+   "vol24": 1918,
    "end": "2026-12-31",
    "slug": "nvidias-market-cap-end-of-2026",
    "history": [
@@ -542,7 +542,7 @@
      "price": 0.9995
     }
    ],
-   "vol24": 1917,
+   "vol24": 1918,
    "end": "2026-12-31",
    "slug": "nvidias-market-cap-end-of-2026",
    "history": [
@@ -564,7 +564,7 @@
      "price": 0.9995
     }
    ],
-   "vol24": 1917,
+   "vol24": 1918,
    "end": "2026-12-31",
    "slug": "nvidias-market-cap-end-of-2026",
    "history": [
@@ -685,24 +685,24 @@
    ]
   },
   {
-   "question": "Trump renames Strait of Hormuz to \"Strait of Trump\" by December 31?",
+   "question": "Will 4+ ships transit the Strait of Hormuz on any day week of December 28?",
    "outcomes": [
     {
      "name": "Yes",
-     "price": 0.0015
+     "price": 0.705
     },
     {
      "name": "No",
-     "price": 0.9985
+     "price": 0.295
     }
    ],
-   "vol24": 3336,
-   "end": "2027-01-01",
-   "slug": "trump-renames-strait-of-hormuz-to-strait-of-trump-by-december-31",
+   "vol24": 1443,
+   "end": "2027-01-04",
+   "slug": "peak-daily-ship-traffic-through-the-strait-of-hormuz-week-of-december-28",
    "history": [
     [
      "2026-12-30",
-     0.0015
+     0.705
     ]
    ]
   },
@@ -718,7 +718,7 @@
      "price": 0.9975
     }
    ],
-   "vol24": 399789,
+   "vol24": 406204,
    "end": "2027-01-01",
    "slug": "will-the-us-invade-iran-before-2027",
    "history": [
@@ -828,7 +828,7 @@
      "price": 0.9955
     }
    ],
-   "vol24": 58789,
+   "vol24": 79427,
    "end": "2027-01-28",
    "slug": "fed-decision-in-january-20260729233815502",
    "history": [
@@ -850,7 +850,7 @@
      "price": 1.0
     }
    ],
-   "vol24": 398,
+   "vol24": 291,
    "end": "2026-12-13",
    "slug": "government-shutdown-by",
    "history": [
@@ -865,20 +865,20 @@
    "outcomes": [
     {
      "name": "Yes",
-     "price": 0.007
+     "price": 0.006
     },
     {
      "name": "No",
-     "price": 0.993
+     "price": 0.994
     }
    ],
-   "vol24": 115,
+   "vol24": 83,
    "end": "2027-01-02",
    "slug": "trump-approval-rating-on-january-1",
    "history": [
     [
      "2026-12-30",
-     0.007
+     0.006
     ]
    ]
   },
@@ -960,7 +960,7 @@
      "price": 1.0
     }
    ],
-   "vol24": 9188,
+   "vol24": 9073,
    "end": "2026-12-01",
    "slug": "another-nvidia-board-member-announced-resignation-or-removal-byptptpt",
    "history": [
@@ -982,7 +982,7 @@
      "price": 1.0
     }
    ],
-   "vol24": 110198,
+   "vol24": 94872,
    "end": "2027-01-01",
    "slug": "how-many-jensen-huang-affairs-will-be-reported-by-december-31",
    "history": [
