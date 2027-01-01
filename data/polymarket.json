@@ -1,6 +1,6 @@
 {
  "source": "Polymarket Gamma/CLOB API（GitHub Actions每日更新）",
- "fetched_at": "2027-01-01T17:38:28.692886Z",
+ "fetched_at": "2027-01-01T20:28:20.767819Z",
  "markets": [
   {
    "question": "Will Colette Kress be the next CEO of NVIDIA?",
@@ -584,7 +584,7 @@
      "price": 0.0
     }
    ],
-   "vol24": 20,
+   "vol24": 0,
    "end": "2026-12-31",
    "slug": "nvidias-market-cap-end-of-2026",
    "history": [
@@ -614,7 +614,7 @@
      "price": 1.0
     }
    ],
-   "vol24": 20,
+   "vol24": 0,
    "end": "2026-12-31",
    "slug": "nvidias-market-cap-end-of-2026",
    "history": [
@@ -644,7 +644,7 @@
      "price": 1.0
     }
    ],
-   "vol24": 20,
+   "vol24": 0,
    "end": "2026-12-31",
    "slug": "nvidias-market-cap-end-of-2026",
    "history": [
@@ -674,7 +674,7 @@
      "price": 1.0
     }
    ],
-   "vol24": 20,
+   "vol24": 0,
    "end": "2026-12-31",
    "slug": "nvidias-market-cap-end-of-2026",
    "history": [
@@ -704,7 +704,7 @@
      "price": 1.0
     }
    ],
-   "vol24": 20,
+   "vol24": 0,
    "end": "2026-12-31",
    "slug": "nvidias-market-cap-end-of-2026",
    "history": [
@@ -734,7 +734,7 @@
      "price": 1.0
     }
    ],
-   "vol24": 20,
+   "vol24": 0,
    "end": "2026-12-31",
    "slug": "nvidias-market-cap-end-of-2026",
    "history": [
@@ -764,7 +764,7 @@
      "price": 1.0
     }
    ],
-   "vol24": 20,
+   "vol24": 0,
    "end": "2026-12-31",
    "slug": "nvidias-market-cap-end-of-2026",
    "history": [
@@ -914,7 +914,7 @@
      "price": 1.0
     }
    ],
-   "vol24": 28451,
+   "vol24": 25950,
    "end": "2026-06-01",
    "slug": "iran-agrees-to-surrender-enriched-uranium-stockpile-by",
    "history": [
@@ -940,7 +940,7 @@
      "price": 0.9995
     }
    ],
-   "vol24": 116337,
+   "vol24": 76100,
    "end": "2027-01-01",
    "slug": "strait-of-hormuz-traffic-returns-to-normal-by-december-31",
    "history": [
@@ -951,28 +951,24 @@
    ]
   },
   {
-   "question": "US x Iran effective ceasefire continues through December 15, 2026?",
+   "question": "Israel x Iran ceasefire continues through January 31, 2027?",
    "outcomes": [
     {
      "name": "Yes",
-     "price": 1.0
+     "price": 0.305
     },
     {
      "name": "No",
-     "price": 0.0
+     "price": 0.695
     }
    ],
-   "vol24": 3569758,
-   "end": "2026-12-16",
-   "slug": "us-iran-effective-ceasefire-continues-throughptptpt-20261130",
+   "vol24": 188350,
+   "end": "2027-02-01",
+   "slug": "israel-x-iran-ceasefire-continues-throughptptpt-20261126",
    "history": [
     [
-     "2026-12-31",
-     1.0
-    ],
-    [
      "2027-01-01",
-     1.0
+     0.305
     ]
    ]
   },
@@ -1048,7 +1044,7 @@
      "price": 0.9955
     }
    ],
-   "vol24": 48613,
+   "vol24": 6635,
    "end": "2027-01-31",
    "slug": "us-recession-by-end-of-2026",
    "history": [
@@ -1078,7 +1074,7 @@
      "price": 0.9965
     }
    ],
-   "vol24": 120282,
+   "vol24": 123526,
    "end": "2027-01-28",
    "slug": "fed-decision-in-january-20260729233815502",
    "history": [
@@ -1108,7 +1104,7 @@
      "price": 1.0
     }
    ],
-   "vol24": 1290,
+   "vol24": 1356,
    "end": "2026-12-13",
    "slug": "government-shutdown-by",
    "history": [
@@ -1127,32 +1123,24 @@
    ]
   },
   {
-   "question": "Will Trump's approval rating be less than 37.0 on January 1, 2027?",
+   "question": "Will Trump's approval rating be at least 35.0 on January 8, 2027?",
    "outcomes": [
     {
      "name": "Yes",
-     "price": 0.005
+     "price": 0.9795
     },
     {
      "name": "No",
-     "price": 0.995
+     "price": 0.0205
     }
    ],
-   "vol24": 338,
-   "end": "2027-01-02",
-   "slug": "trump-approval-rating-on-january-1",
+   "vol24": 6040,
+   "end": "2027-01-09",
+   "slug": "trump-approval-rating-at-least-on-january-8",
    "history": [
     [
-     "2026-12-30",
-     0.0125
-    ],
-    [
-     "2026-12-31",
-     0.009
-    ],
-    [
      "2027-01-01",
-     0.005
+     0.9795
     ]
    ]
   },
@@ -1251,20 +1239,20 @@
    "outcomes": [
     {
      "name": "Yes",
-     "price": 0.135
+     "price": 0.145
     },
     {
      "name": "No",
-     "price": 0.865
+     "price": 0.855
     }
    ],
-   "vol24": 4442,
+   "vol24": 6459,
    "end": "2027-04-01",
    "slug": "us-takes-a-stake-in-nvidia-byptptpt",
    "history": [
     [
      "2027-01-01",
-     0.135
+     0.145
     ]
    ]
   },
@@ -1280,7 +1268,7 @@
      "price": 1.0
     }
    ],
-   "vol24": 1182583,
+   "vol24": 1055326,
    "end": "2027-01-01",
    "slug": "how-many-jensen-huang-affairs-will-be-reported-by-december-31",
    "history": [
@@ -1310,7 +1298,7 @@
      "price": 0.915
     }
    ],
-   "vol24": 19619,
+   "vol24": 19819,
    "end": "2028-01-31",
    "slug": "which-ai-companies-default-before-2028",
    "history": [
